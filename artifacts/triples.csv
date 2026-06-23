@@ -1,0 +1,589 @@
+subject,relation,object,source,evidence
+UNITED_STATES,HAS_ELECTRIC_VEHICLE_SALES,"315,000",doc_1,"electric vehicle market in the United States has grown from a few thousand vehicles in 2010 to more than 315,000 vehicles sold annually from 2018 to 2020"
+UNITED_STATES,HAS_ELECTRIC_VEHICLE_SHARE,2.4%,doc_1,"In 2020, the electric share of new vehicle sales was approximately 2.4%"
+STATES_WITH_ZEV_REGULATIONS,HAS_ELECTRIC_VEHICLE_SALES_SHARE,TWO_THIRDS,doc_1,States with ZEV regulations were responsible for about two-thirds of 2020 U.S. electric vehicle sales
+METROPOLITAN_AREAS_WITH_HIGH_ELECTRIC_UPTAKE,HAS_CONSUMER_INCENTIVES,"$1,500-$5,500",doc_1,"The top 11 metropolitan areas with the highest uptake had substantial consumer incentives ranging from $1,500 to more than $5,500"
+METROPOLITAN_AREAS_WITH_HIGH_ELECTRIC_UPTAKE,HAS_PUBLIC_CHARGERS_PER_MILLION_POPULATION,935,doc_1,the ten with the highest uptake averaged a 10% electric share and 935 public chargers per million population
+METROPOLITAN_AREAS_WITH_HIGH_ELECTRIC_UPTAKE,HAS_WORKPLACE_CHARGERS_PER_MILLION_POPULATION,430,doc_1,the ten areas with the highest uptake averaged 430 workplace chargers per million population
+STATES_WITHOUT_ZEV_REGULATIONS,HAS_ELECTRIC_VEHICLE_SHARE,1.3%,doc_1,"states without such regulations, which had a 1.3% average electric vehicle share"
+UNITED_STATES,HAS_ELECTRIC_VEHICLE_SALES_YEAR,2020,doc_1,"In 2020, the electric share of new vehicle sales was approximately 2.4%"
+ELECTRIC_VEHICLE_OUTLOOK,PUBLISHER,BLOOMBERGNEF,doc_10,BloombergNEF | Bloomberg Finance LP
+ELECTRIC_VEHICLE_OUTLOOK,TOPIC,ELECTRIFICATION,doc_10,"how electrification, shared mobility, autonomous driving"
+CHINA,RANK,GLOBAL_EV_MARKET_LEADER,doc_10,China still dominates the global EV market
+ELECTRIC_COMMERCIAL_VEHICLES,FORECAST,BLISTERING_YEAR,doc_10,electric commercial vehicles set for another blistering year
+DEVELOPING_ECONOMIES,RECORD_SALES,ELECTRIC_VEHICLES,doc_10,"Developing economies like Thailand, India, Turkey, Brazil and others are all experiencing record sales"
+NVIDIA,ANNOUNCED_STOCK_SPLIT,10-for-1 forward stock split,doc_11,NVIDIA announced a ten-for-one forward stock split of NVIDIA’s issued common stock
+NVIDIA,REPORTED_REVENUE,$26.0 billion,doc_11,NVIDIA reported revenue for the first quarter of $26.0 billion
+NVIDIA,INCREASED_DIVIDEND,150% increase,doc_11,NVIDIA is increasing its quarterly cash dividend by 150% from $0.04 per share to $0.10 per share
+NVIDIA,RELEASED_QUARTERLY_OUTLOOK,Q2 Fiscal 2025,doc_11,NVIDIA’s outlook for the second quarter of fiscal 2025 is as follows
+NVIDIA,HOSTED_CONFERENE_CALL,"22, 2024",doc_11,NVIDIA will conduct a conference call with analysts and investors to discuss its first quarter fiscal 2025 financial results today
+Jensen Huang,FOUNDER_OF,NVIDIA,doc_11,"Jensen Huang, founder and CEO of NVIDIA"
+NVIDIA,TRADED_ON,NASDAQ,doc_11,NVIDIA (NASDAQ: NVDA)
+NVIDIA,ANNOUNCED_FINANCIAL_RESULTS,Q1 Fiscal 2025,doc_11,"NVIDIA today reported revenue for the first quarter ended April 28, 2024"
+NVIDIA,INCREASED_EARNINGS_PER_SHARE,21% increase,doc_11,"GAAP earnings per diluted share was $5.98, up 21% from the previous quarter"
+NVIDIA,RELEASED_SOFTWARE_OFFERING,NVIDIA NIM,doc_11,"NVIDIA NIM is our new software offering that delivers enterprise-grade, optimized generative AI"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,LISTED_ON,NASDAQ,doc_12,"Polestar Automotive Holding UK PLC (“Polestar” or the “Company,” Nasdaq: PSNY)"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,HEADQUARTERED_IN,GOTHENBURG_SWEDEN,doc_12,"GOTHENBURG, SWEDEN – 8 November 2023."
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,REPORTED_REVENUE,1844.4_MILLION_USD,doc_12,"Revenue 1,844.4 1,476.7 25"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,REPORTED_COST_OF_SALES,1823.2_MILLION_USD,doc_12,"Cost of sales (1,823.2) (1,419.3) 28"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,REPORTED_GROSS_PROFIT,21.2_MILLION_USD,doc_12,Gross profit 21.2 57.5 (63)
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,REPORTED_OPERATING_LOSS,735.0_MILLION_USD,doc_12,"Operating loss (735.0) (1,081.6) (32)"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,REPORTED_ADJUSTED_OPERATING_LOSS,735.0_MILLION_USD,doc_12,Adjusted operating loss(2) (735.0) (709.3) 4
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,ENDED_WITH_CASH,951.1_MILLION_USD,doc_12,Ending cash 951.1
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,DELIVERED_VEHICLES,41817,doc_12,"Global volumes1 41,817 30,424 37"
+POLESTAR_AUTOMOTIVE_HOLDING_UK_PLC,HAS_LOCATIONS,157,doc_12,Locations3 157 128 +29
+VINFAST,REPORTED_REVENUE,511.6 MILLION USD,doc_13,"Revenue reached US$511.6 million, up 49.3% year-over-year."
+VINFAST,DELIVERED_VEHICLES,21912,doc_13,"VinFast reported strong third-quarter results, delivering 21,912 vehicles, a 115% year-over-year increase."
+VINFAST,YEAR_OVER_YEAR_INCREASE,115%,doc_13,"VinFast reported strong third-quarter results, delivering 21,912 vehicles, a 115% year-over-year increase."
+VINFAST,REVENUE_YEAR_OVER_YEAR_INCREASE,49.3%,doc_13,"Revenue reached US$511.6 million, up 49.3% year-over-year."
+VINFAST,GROSS_LOSS,122.8 MILLION USD,doc_13,"Gross loss was VND2,957,886 million (US$122.8 million) in the third quarter of 2024, representing a decrease of 45.6% from the second quarter of 2024."
+VINFAST,GROSS_MARGIN,-24.0%,doc_13,The gross margin in the third quarter of 2024 was negative 24.0%.
+VINFAST,FOUNDER,VINGROUP,doc_13,"grants from our Founder, whereby we expect to receive a potential of $3.5 billion injection by the end of 2026."
+VINFAST,EXPECTED_INJECTION,3.5 BILLION USD,doc_13,"grants from our Founder, whereby we expect to receive a potential of $3.5 billion injection by the end of 2026."
+VINFAST,EXPECTED_INJECTION_YEAR,2026,doc_13,"grants from our Founder, whereby we expect to receive a potential of $3.5 billion injection by the end of 2026."
+VINFAST,VEHICLE_DELIVERY_TARGET,80000,doc_13,"We expect to finish 2024 on a strong note and meet our 80,000-vehicle delivery target, as the momentum in Q3 has continued into Q4."
+VINFAST,VEHICLE_DELIVERY_TARGET_YEAR,2024,doc_13,"We expect to finish 2024 on a strong note and meet our 80,000-vehicle delivery target, as the momentum in Q3 has continued into Q4."
+ZEEKR,LISTED_ON,NYSE,doc_14,"ZEEKR Intelligent Technology Holding Limited (""ZEEKR"" or the ""Company"") (NYSE: ZK)"
+ZEEKR,PARENT_COMPANY,Geely Group,doc_14,"strategic advantages and synergies we derive from our parent company, Geely Group"
+ZEEKR,FOUNDED_BY,Andy An,doc_14,"said Mr. Andy An, ZEEKR's chief executive officer"
+ZEEKR,HAS_MODEL,ZEEKR 001,doc_14,"the all-new ZEEKR 001 2024 model, a five-seater, cross-over shooting brake"
+ZEEKR,HAS_MODEL,ZEEKR 009,doc_14,"the ZEEKR 009 Grand, a deluxe version of the ZEEKR 009"
+ZEEKR,DELIVERED_VEHICLES,33059,doc_14,"First quarter deliveries soared to 33,059 vehicles"
+ZEEKR,REVENUE,14736.8,doc_14,"Total revenues 14,736.8"
+ZEEKR,VEHICLE_SALES,8174.1,doc_14,"Vehicle sales 8,174.1"
+ZEEKR,NET_LOSS,2022.1,doc_14,"Net loss (2,022.1)"
+ZEEKR,GROSS_PROFIT,1739.4,doc_14,"Gross profit 1,739.4"
+IEA,PUBLISHED_REPORT,Global EV Outlook 2024,doc_15,"IEA (2024), Global EV Outlook 2024, IEA, Paris"
+Global EV Outlook 2024,RELEASED_YEAR,2024,doc_15,"IEA (2024), Global EV Outlook 2024, IEA, Paris"
+EV_COMPANIES,OUTPERFORMED_STOCK_MARKET,GENERAL_STOCK_MARKETS,doc_15,the stocks of EV companies have consistently outperformed general stock markets
+PURE_PLAY_EV_MAKERS,COMBINED_MARKET_CAPITALISATION,USD 1 trillion,doc_15,the combined market capitalisation of pure play EV makers boomed from USD 100 billion in 2020 to USD 1 trillion at the end of 2023
+TESLA,SHARE_PRICE_DECREASE,15%,doc_15,Tesla’s shares were on average 15% lower in 2023 than in 2021‑2022
+BYD,SHARE_PRICE_DECREASE,15%,doc_15,BYD’s average stock also fell 15% in 2023 relative to 2022
+PURE_PLAY_EV_CARMARKERS,COMBINED_MARKET_CAPITALISATION_DECREASE,20%,doc_15,the combined market capitalisation of pure play EV carmakers fell by nearly 20% on average relative to 2022
+CATL,MARKET_CAPITALISATION_LOW,three-year low,doc_15,"CATL was trading near a three-year low, with a market capitalisation at its lowest point since the end of 2020"
+PURE_PLAY_EV_PLAYERS,COMBINED_MARKET_CAPITALISATION_DECREASE,major incumbents,doc_15,the combined market capitalisation of pure play EV players fell below that of major incumbents
+EV_BATTERY_MAKERS,IMPACTED_BY_COMPETITION,shrinking profits,doc_15,"Fiercer competition and shrinking profits also have an impact upstream, among EV battery makers"
+IEA,DISCONTINUED_DATA_FORMAT,Beyond 2020 format,doc_15,The IEA has discontinued providing data in the Beyond 2020 format
+MERCEDES_BENZ_GROUP,HAS_CHAIRMAN_OF_SUPERVISORY_BOARD,MARTIN_BRUDERMULLER,doc_16,Chairman of the Supervisory Board: Martin Brudermüller
+MERCEDES_BENZ_GROUP,HAS_CHAIRMAN_OF_BOARD_OF_MANAGEMENT,OLA_KALLENIOUS,doc_16,"Represented by the Board of Management: Ola Källenius, Chairman;"
+MERCEDES_BENZ_GROUP,HAS_REVENUE,153.2 BILLION EUROS,doc_16,€ 153.2bn Revenue 2022: € 150 bn
+MERCEDES_BENZ_GROUP,HAS_EBIT,19.7 BILLION EUROS,doc_16,€ 19.7bn EBIT 2022: € 20.5 bn
+MERCEDES_BENZ_GROUP,HAS_FREE_CASH_FLOW_IND_BUSINESS,11.3 BILLION EUROS,doc_16,€ 11.3bn Free Cash Flow Ind. Business 2022: € 8.1 bn
+MERCEDES_BENZ_GROUP,HAS_EARNINGS_PER_SHARE,13.46 EUROS,doc_16,€ 13.46 Earnings per share 2022: € 13.55
+MERCEDES_BENZ_GROUP,HAS_DIVIDEND,5.30 EUROS,doc_16,€ 5.30 Dividend 2022: € 5.20
+MERCEDES_BENZ_GROUP,HAS_NET_LIQUIDITY_IND_BUSINESS,31.7 BILLION EUROS,doc_16,The Net Liquidity of the Industrial Business rose to €31.7 billion (end of 2022: €26.6 billion).
+MERCEDES_BENZ_GROUP,HAS_RESEARCH_AND_DEVELOPMENT_EXPENDITURE,10.0 BILLION EUROS,doc_16,Research & Development expenditure amounted to €10.0 billion (2022: €8.5 billion).
+MERCEDES_BENZ_GROUP,HAS_GROUP_UNIT_SALES,2.49 MILLION,doc_16,2.49mn Group Unit Sales 2022: 2.45 mn
+MERCEDES_BENZ_GROUP,HAS_GROUP_INVESTMENTS_IN_PROPERTY_PLANT_AND_EQUIPMENT,3.7 BILLION EUROS,doc_16,"Group investments in property, plant and equipment in the full year totaled €3.7 billion (2022: €3.5 billion)."
+ELECTRIC_VEHICLE,REDUCE_GREENHOUSE_GAS_EMISSIONS,GREENHOUSE_GAS_EMISSIONS,doc_17,All forms of electric vehicles can help reduce emissions.
+ELECTRIC_VEHICLE,IMPROVE_PUBLIC_HEALTH,PUBLIC_HEALTH,doc_17,Using electricity as a power source for transportation improves public health.
+TRANSPORTATION_SECTOR,LARGEST_SOURCE_OF_GREENHOUSE_GAS_EMISSIONS,GREENHOUSE_GAS_EMISSIONS,doc_17,The transportation sector is the largest source of greenhouse gas emissions in the United States.
+ELECTRIC_VEHICLE,PRODUCE_ZERO_TAILPIPE_EMISSIONS,TAILPIPE_EMISSIONS,doc_17,All-electric vehicles produce zero tailpipe emissions.
+PLUG_IN_HYBRID_ELECTRIC_VEHICLE,PRODUCE_ZERO_TAILPIPE_EMISSIONS,TAILPIPE_EMISSIONS,doc_17,PHEVs produce no tailpipe emissions when operating in all-electric mode.
+ELECTRIC_VEHICLE,DEPEND_ON_ELECTRICITY_SOURCE,ELECTRICITY_SOURCE,doc_17,The life cycle emissions of an electric vehicle depend on the source of the electricity used to charge it.
+ELECTRIC_VEHICLE_BATTERY,HAVE_EXTENDED_LIFE,BATTERY_LIFE,doc_17,The advanced batteries in electric vehicles are designed for extended life.
+ELECTRIC_VEHICLE_MANUFACTURER,OFFER_BATTERY_WARRANTIES,BATTERY_WARRANTY,doc_17,"Several manufacturers of electric vehicles are offering 8-year/100,000-mile battery warranties."
+ELECTRIC_VEHICLE,HAVE_LOWER_ENERGY_COSTS,ENERGY_COST,doc_17,Although energy costs for EVs are generally lower than for similar conventional vehicles.
+FEDERAL_CLEAN_VEHICLE_TAX_CREDITS,AVAILABLE_TO_CONSUMERS,CONSUMER,doc_17,The federal Clean Vehicle Tax Credits are available to consumers.
+ELECTRIC_VEHICLES,ACCOUNT_FOR,15%_OF_GLOBAL_ENERGY_RELATED_EMISSIONS,doc_18,"electric vehicle (EV)s are the key technology to decarbonise road transport, a sector that accounts for over 15% of global energy-related emissions."
+ELECTRIC_VEHICLES,KEY_TECHNOLOGY_FOR,DECARBONISING_ROAD_TRANSPORT,doc_18,"electric vehicle (EV)s are the key technology to decarbonise road transport, a sector that accounts for over 15% of global energy-related emissions."
+ELECTRIC_VEHICLES,SALES_GROWTH_RATE,18%_OF_NEW_CARS_SOLD_IN_2023,doc_18,Passenger electric cars are surging in popularity – we estimate that 18% of new cars sold in 2023 will be electric.
+ELECTRIC_VEHICLES,LEADING_MARKETS,CHINA_EUROPE_AND_THE_UNITED_STATES,doc_18,"China, Europe and the United States remain the leading electric vehicle markets"
+ELECTRIC_VEHICLES,BARRIERS_TO_ADOPTION,HIGHER_PURCHASE_COSTS_AND_LACK_OF_CHARGING_INFRASTRUCTURE,doc_18,"Sales in some countries, especially developing and emerging countries, have been slow due to typically higher purchase costs compared to conventional vehicles and a lack of charging infrastructure."
+NET_ZERO_EMISSIONS_BY_2050_SCENARIO,TARGET_YEAR,2050,doc_18,"If the growth experienced in the past two years is sustained, CO2 emissions from cars can by 2030 be put on a pathway aligned with the Net Zero Emissions by 2050 (NZE) Scenario."
+ELECTRIC_VEHICLES,SALES_FORECAST,MORE_THAN_ONE_IN_FIVE_NEW_CARS_SOLD_IN_2024,doc_18,We estimate that more than one in five new cars sold in 2024 will be electric.
+ELECTRIC_VEHICLES,REGIONAL_PROGRESS,CHINA_EUROPE_AND_THE_UNITED_STATES,doc_18,"Countries and regions making notable progress to advance electric cars include China, Europe and the United States"
+ELECTRIC_VEHICLES,GLOBAL_PHENOMENON_STATUS,NOT_YET,doc_18,"However, electric vehicles are not yet a global phenomenon."
+IEA,DISCONTINUED_DATA_FORMAT,BEYOND_2020_FORMAT,doc_18,The IEA has discontinued providing data in the Beyond 2020 format (IVT files and through WDS).
+IEA,NEW_DATA_PLATFORM,STAT_DATA_EXPLORER,doc_18,"Data is now available through the .Stat Data Explorer, which also allows users to export data in Excel and CSV formats."
+REE_AUTOMOTIVE,ANNOUNCED_FINANCIAL_RESULTS_FOR,FOURTH_QUARTER_2021,doc_19,REE Automotive Ltd. announced its financial results for the fourth quarter of 2021.
+REE_AUTOMOTIVE,FOCUSED_ON,EXECUTING_MILESTONE_DELIVERABLES,doc_19,REE is focused on executing milestone deliverables on its signed strategic collaborations.
+REE_AUTOMOTIVE,COLLABORATED_WITH,MORGAN_OLSON,doc_19,REE Automotive to develop commercial electric vehicles with Morgan Olson.
+DANIEL_BAREL,IS_CO_FOUNDER_AND_CHIEF_EXECUTIVE_OFFICER_OF,REE_AUTOMOTIVE,doc_19,"Daniel Barel, REE’s Co-Founder and Chief Executive Officer said:"
+REECORNER_TECHNOLOGY,ENABLES,NEW_GENERATION_OF_VEHICLES,doc_19,REEcorner technology to enable a new generation of vehicles Powered by REE.
+REE_AUTOMOTIVE,EXPECTED_TO_COMMENCE,COMMERCIAL_TRIALS_FOR_P7_PLATFORM,doc_19,the upcoming commencement of commercial trials for the P7 platform
+REE_AUTOMOTIVE,EXPECTED_TO_BEGIN,FULL_VEHICLE_LEVEL_VALIDATION_AND_HOMOLOGATION,doc_19,Full vehicle level validation & homologation are currently scheduled to begin mid-year
+REE_AUTOMOTIVE,BUILDING_PRODUCTION_CAPABILITIES_TO_SUPPORT,SERIAL_PRODUCTION_IN_2023,doc_19,REE is also building its production capabilities to support serial production in 2023.
+P7_MODULAR_PLATFORM,OFFERS,GREATEST_INTERIOR_SPACE_AND_VOLUMETRIC_EFFICIENCY,doc_19,"Fully flat from end-to-end, the P7 platform offers REE’s greatest interior space and volumetric efficiency"
+REE_AUTOMOTIVE,VALIDATED,REECORNER_TECHNOLOGY,doc_19,After validating our REEcorner technology and building our supply chain in 2019 and 2020
+US_EV_SALES,SHARE_OF_TOTAL_NEW_VEHICLE_SALES,7.3%,doc_2,EV share of total new-vehicle sales in Q1 was 7.3%
+US_EV_SALES,YEAR_OVER_YEAR_GROWTH_RATE,2.6%,doc_2,Sales in Q1 rose 2.6% year over year
+US_EV_SALES,QUARTER_OVER_QUARTER_GROWTH_RATE,-15.2%,doc_2,Sales in Q1 fell 15.2% compared to Q4 2023
+TESLA,GLOBAL_DELIVERIES_GROWTH_RATE,-13.3%,doc_2,Tesla sales in the U.S. were down 13.3% year over year
+TESLA,SHARE_OF_ELECTRIC_VEHICLE_MARKET,51.3%,doc_2,Tesla’s share of the electric vehicle market in Q1 2024 was 51.3%
+US_EV_MARKET,AVERAGE_TRANSACTION_PRICE,"$55,167",doc_2,"The average transaction price for a new EV in Q1 was $55,167"
+TESLA,AVERAGE_TRANSACTION_PRICE,"$52,315",doc_2,"Tesla’s average transaction price was $52,315 in Q1"
+CADILLAC,YEAR_OVER_YEAR_EV_SALES_GROWTH_RATE,499.2%,doc_2,Cadillac achieved a 499.2% year-over-year increase in electric vehicle sales
+CHEVY_BOLT,YEAR_OVER_YEAR_SALES_GROWTH_RATE,-64.3%,doc_2,Bolt sales fell 64.3% year over year in Q1
+FORD,YEAR_OVER_YEAR_EV_SALES_GROWTH_RATE,86.1%,doc_2,Ford achieved an 86.1% year-over-year increase in EV sales
+NIKOLA_CORPORATION,REPORTS_FINANCIAL_RESULTS,FIRST_QUARTER_2023,doc_20,"Nikola Corporation today reported financial results and business updates for the quarter ended March 31, 2023."
+NIKOLA_CORPORATION,FOCUSES_ON,NORTH_AMERICA,doc_20,"We have reprioritized the business, focusing on the North American market"
+NIKOLA_CORPORATION,SELLS_STAKE_IN,EUROPEAN_MANUFACTURING_JOINT_VENTURE,doc_20,we are selling our stake in the European manufacturing joint venture to Iveco Group
+IVECO_GROUP,REMAINS_PARTNER_OF,NIKOLA_CORPORATION,doc_20,Iveco will remain an important partner and key supplier for us
+NIKOLA_CORPORATION,RECEIVES_INVESTMENT_FROM,VOLTERA_POWER,doc_20,"we announced the execution of a joint development agreement with Voltera Power, backed by EQT"
+VOLTERA_POWER,SUPPLIES_CAPITAL_FOR,HYLA_HYDROGEN_REFUELING_STATIONS,doc_20,Voltera intends to supply the capital for up to 50 HYLA hydrogen refueling stations
+NIKOLA_CORPORATION,MAKES_PROGRESS_ON,PHH_PROJECT,doc_20,"We have made significant progress on PHH, receiving unanimous approval from the City of Buckeye City Council"
+NIKOLA_CORPORATION,ORDERS_EQUIPMENT_FOR,PHH_PROJECT,doc_20,We are ordering long lead-time equipment and continue to work on completing Phase 2
+CALIFORNIA_AIR_RESOURCES_BOARD,MANDATES_ZERO_EMISSION_VEHICLES,DRAYAGE_TRUCKS,doc_20,"beginning January 1, 2024, only zero-emission drayage trucks may register in the CARB Online System"
+NIKOLA_CORPORATION,PROVIDES_SOLUTIONS_FOR,FLEETS_TO_ACHIEVE_COMPLIANCE,doc_20,We are a one-stop solution for fleets to achieve compliance with regulatory requirements
+COX_AUTOMOTIVE_DEALER_SENTIMENT_INDEX,HAS_COST_INDEX_SCORE,RECORD_HIGH,doc_21,"The cost index in Q2 is at a record high, matching the peak in Q2 2022."
+JONATHAN_SMOKE,IS_CHIEF_ECONOMIST_OF,COX_AUTOMOTIVE,doc_21,"Cox Automotive Chief Economist Jonathan Smoke noted, “There is a lot of uncertainty in this market, leaving consumers and dealers alike unsure of the road ahead."
+ZEEKR,INITIAL_PUBLIC_OFFERING_YEAR,2024,doc_22,Zeekr's strong US IPO
+ZEEKR,COUNTRY_OF_ORIGIN,CHINA,doc_22,US by a Chinese company
+ZEEKR,CITY_OF_ORIGIN,HANGZHOU,doc_22,Hangzhou-based premium car
+FINANCIAL_TIMES,SUBSCRIPTION_OFFER_END_DATE,27 FEBRUARY 2025,doc_22,Offer available until 27 February 2025
+FINANCIAL_TIMES,SUBSCRIPTION_PRICE,$75,doc_22,Then $75 per month
+FINANCIAL_TIMES,SUBSCRIPTION_DISCOUNT,20%,doc_22,Pay a year upfront and save 20%
+FINANCIAL_TIMES,SUBSCRIPTION_DELIVERY_DAYS,MONDAY-SATURDAY,doc_22,FT newspaper delivered Monday-Saturday
+FINANCIAL_TIMES,SUBSCRIBER_COUNT,1 MILLION,doc_22,over a million readers pay to read the Financial Times
+FINANCIAL_TIMES,SUBSCRIPTION_TRIAL_PERIOD,CANCEL_ANYTIME,doc_22,Cancel anytime during your trial
+CADSI,RELEASED_IN,Q3 2024,doc_23,The Q3 2024 Cox Automotive Dealer Sentiment Index (CADSI)
+JONATHAN_SMOKE,TITLE,CHIEF_ECONOMIST,doc_23,"said Jonathan Smoke, chief economist at Cox Automotive"
+TESLA,RECEIVED_SUBSIDY,US$3.1 BILLION,doc_24,Tesla has received US$3.1 billion in tax credits
+US_FEDERAL_GOVERNMENT,OFFERS_SUBSIDY,"US$7,500 TAX CREDIT",doc_24,"federal government boosts demand for electric vehicles by offering a US$7,500 tax credit"
+BIDEN_ADMINISTRATION,PROMISED_INVESTMENT,US$400 BILLION,doc_24,Biden administration promised a US$400 billion investment into clean energy
+BIDEN_ADMINISTRATION,PLANNED_CHARGING_STATIONS,"500,000",doc_24,"build at least 500,000 charging stations by 2030"
+DELOITTE_SURVEY,FOUND_CONCERN_ABOUT,CARBON_FOOTPRINT,doc_24,68 percent of respondents were very concerned about their carbon footprint
+DELOITTE_SURVEY,FOUND_SUPPORT_FOR,GOVERNMENT_ROLE_IN_ENERGY_STRATEGY,doc_24,86 percent of respondents believing that government should play a role in setting a vision and path for US energy strategy
+TESLA,DEVELOPED_TECHNOLOGY,AUTONOMOUS_VEHICLES,doc_24,Tesla have invested billions of dollars of cash into research and development to create innovative products such as autonomous vehicles
+ELECTRIC_VEHICLES,REDUCE,WORLDWIDE_POLLUTION,doc_24,electric vehicles reduce worldwide pollution by avoiding gas
+ELECTRIC_VEHICLES,HAVE_BENEFIT,LOWER_CENTER_OF_GRAVITY,doc_24,"electric vehicles have a lower center of gravity, which reduces rolling over odds"
+ELECTRIC_VEHICLE_INDUSTRY,DISPLAYS_SIGN_OF,IMPENDING_CRASH,doc_24,the EV industry today displays the telltale signs of an impending crash
+JOE_BIDEN,TITLE,US_PRESIDENT,doc_25,"via executive order by the US president, Joe Biden"
+US_CHINA_RELATIONS,IMPACTS,MULTINATIONAL_COMPANIES,doc_25,persistent state of heightened risk for multinational companies
+US_CHINA_RELATIONS,TRAJECTORY,HEIGHTENED_RISK,doc_25,long-term trajectory of the US-China relationship points to a persistent state of heightened risk
+GLOBAL_EV_SALES,PROJECTED_GROWTH_RATE,20%,doc_26,global EV sales are projected to increase by 20%1
+CHINA,EXPECTED_MARKET_DOMINANCE,TRUE,doc_26,China expected to continue to dominate the market
+GLOBAL_EV_SALES,PREVIOUS_YEAR_GROWTH_RATE,40%,doc_26,global EV sales growing 40% last year
+EV_SALES,PROJECTED_GROWTH_RATE_2024,20%,doc_26,consensus of reports estimates EV sales to grow by 20% in 2024
+INTERNAL_COMBUSTION_ENGINE_VEHICLES,NUMBER_OF_VEHICLES_TO_REPLACE,1.3 BILLION,doc_26,the world still needs to replace 1.3 billion internal combustion engine vehicles
+ELECTRIC_VEHICLES,CURRENT_NUMBER_OF_VEHICLES,40 MILLION,doc_26,we have only 40 million EVs on the road today
+TESLA,COMPANY_TYPE,PURE_EV_COMPANY,doc_26,Pure EV companies such as Tesla
+FORD,COMPANY_TYPE,LEGACY_AUTOMOTIVE_COMPANY,doc_26,Traditional ICE car companies like Ford
+ELECTRIC_VEHICLES,PRICE_TREND,DECLINING,doc_26,EV prices are declining compared to ICE
+ELECTRIC_VEHICLE_TECHNOLOGY,DEVELOPMENT_TREND,RAPIDLY_IMPROVING,doc_26,technology and infrastructure are improving rapidly
+JOINT_OFFICE,PARTNERS_WITH,PRIVATE_SECTOR,doc_27,The Joint Office is your partner in government to accelerate zero-emission fueling and transportation projects
+JOINT_OFFICE,ACCELERATES,ZERO_EMISSION_FUELING_PROJECTS,doc_27,The Joint Office is your partner in government to accelerate zero-emission fueling and transportation projects
+PRIVATE_SECTOR,BRINGS,EXPERTISE,doc_27,The private sector brings a wealth of expertise and real-world perspective to this space
+JOINT_OFFICE,SUPPORTS,ELECTRICAL_DISTRIBUTION_INNOVATION,doc_27,From advancing the development of common connector standards to evolving open-source software solutions and supporting electrical distribution and transmission innovation
+JOINT_OFFICE,ESTABLISHES,STANDARDS_FOR_EV_CHARGING_INDUSTRY,doc_27,The Joint Office has established the standards and frameworks for the electric vehicle (EV) charging industry
+FEDERAL_GOVERNMENT,COLLABORATES_WITH,PRIVATE_SECTOR,doc_27,"The federal government does not build zero-emission EV charging and refueling infrastructure alone, and that’s why private sector collaboration is so crucial"
+JOINT_OFFICE,HANDLES,TECHNICAL_ASSISTANCE_INQUIRIES,doc_27,We’ve also handled hundreds of technical assistance inquiries from the private sector to support efficient rollout of zero-emission infrastructure
+GOVERNMENT_FUNDING,COMPLEMENTS,PRIVATE_INVESTMENT,doc_27,"Government funding complements private investment, filling in gaps in the national charging network"
+RESEARCH,SHOWS,MOST_CHARGING_HAPPENS_AT_HOME_AND_WORK,doc_27,"Research shows that most charging happens at home and work, where cars are parked for longer periods of time and energy use is more flexible"
+JOINT_OFFICE,FUNDS,INNOVATIVE_APPROACHES_TO_ZERO_EMISSION_INFRASTRUCTURE,doc_27,The Joint Office has funded innovative approaches to zero-emission infrastructure and related needs through the following programs
+BATTERY_ELECTRIC_VEHICLES,REACHED_SALES_MILESTONE,2_MILLION,doc_28,tipped over the two-million-vehicle mark for the first time in 2019
+ELECTRIC_VEHICLE_MARKET,IMPACTED_BY,COVID_19_PANDEMIC,doc_28,the COVID-19 pandemic shook up the automotive industry
+DELOITTE,PUBLISHED_REPORT_ON,ELECTRIC_VEHICLE_TRENDS,doc_28,"In this Deloitte report, we take a new approach to market segmentation"
+PLUG_IN_HYBRID_ELECTRIC_VEHICLES,COMBINED_WITH,BATTERY_ELECTRIC_VEHICLES,doc_28,the combined annual sales of battery electric vehicles and plug-in hybrid electric vehicles
+ELECTRIC_VEHICLE_SALES,FORECASTED_BY,DELOITTE,doc_28,"Since Deloitte last presented a forecast for electric vehicle (EV) sales, in January 2019"
+JOINT_OFFICE,ESTABLISHED_BY,FEDERAL_GOVERNMENT,doc_29,An official website of the United States government
+JOINT_OFFICE,FOCUS_ON,ZERO_EMISSION_FUELING,doc_29,The Joint Office is your partner in government to accelerate zero-emission fueling and transportation projects
+PRIVATE_SECTOR,COLLABORATES_WITH,JOINT_OFFICE,doc_29,private sector collaboration is so crucial—and why the Joint Office is uniquely designed to accelerate that engagement
+NEVI_FORMULA_PROGRAM,RELEASED_BY,STATES_AND_COMMUNITIES,doc_29,Private sector companies are invited to bid into the National Electric Vehicle Infrastructure (NEVI) Formula Program and Charging and Fueling Infrastructure Program opportunities released by states and communities
+JOINT_OFFICE,FUNDS,ZERO_EMISSION_INFRASTRUCTURE,doc_29,The Joint Office has funded innovative approaches to zero-emission infrastructure and related needs through the following programs
+ZERO_EMISSION_INFRASTRUCTURE,SUPPORTED_BY,PUBLIC_SECTOR,doc_29,Public sector support for approaches such as curbside Level 2 charging is crucial to give more mobility choices to people who can’t access charging at home
+ELECTRIC_VEHICLE_CHARGING,HAPPENS_AT,HOME_AND_WORK,doc_29,"Research shows that most charging happens at home and work, where cars are parked for longer periods of time and energy use is more flexible"
+JOINT_OFFICE,PROVIDES,TECHNICAL_ASSISTANCE,doc_29,We’ve also handled hundreds of technical assistance inquiries from the private sector to support efficient rollout of zero-emission infrastructure
+PRIVATE_INVESTMENT,COMPLEMENTED_BY,GOVERNMENT_FUNDING,doc_29,"Government funding complements private investment, filling in gaps in the national charging network to make it easy for everyone to choose to ride and drive electric"
+ELECTRIC_VEHICLE,CAN_HELP_IMPROVE,FUEL_ECONOMY,doc_3,All forms of electric vehicles (EVs) can help improve fuel economy
+ELECTRIC_VEHICLE,CAN_HELP_LOWER,FUEL_COSTS,doc_3,"All forms of electric vehicles (EVs) can help improve fuel economy, lower fuel costs"
+ELECTRIC_VEHICLE,CAN_HELP_REDUCE,EMISSIONS,doc_3,"All forms of electric vehicles (EVs) can help improve fuel economy, lower fuel costs, and reduce emissions"
+TRANSPORTATION_SECTOR,IS_LARGEST_SOURCE_OF,GREENHOUSE_GAS_EMISSIONS,doc_3,The transportation sector is the largest source of greenhouse gas emissions in the United States
+ELECTRIC_VEHICLE,DEPENDS_ON,SOURCE_OF_ELECTRICITY,doc_3,The life cycle emissions of an electric vehicle depend on the source of the electricity used to charge it
+ALL_ELECTRIC_VEHICLE,PRODUCES,ZERO_TAILPIPE_EMISSIONS,doc_3,All-electric vehicles produce zero tailpipe emissions
+PLUG_IN_HYBRID_ELECTRIC_VEHICLE,PRODUCES,ZERO_TAILPIPE_EMISSIONS,doc_3,plug-in hybrid electric vehicles (PHEVs) produce no tailpipe emissions when operating in all-electric mode
+ELECTRIC_VEHICLE_BATTERY,IS_DEIGNED_FOR,EXTENDED_LIFE,doc_3,The advanced batteries in electric vehicles are designed for extended life
+ELECTRIC_VEHICLE_MANUFACTURER,OFFERS,BATTERY WARRANTIES,doc_3,"Several manufacturers of electric vehicles are offering 8-year/100,000-mile battery warranties"
+FEDERAL_CLEAN_VEHICLE_TAX_CREDITS,ARE_AVAILABLE_TO,CONSUMERS,doc_3,"The federal Clean Vehicle Tax Credits are available are available to consumers, fleets, businesses, and tax-exempt entities investing in new, used, and commercial clean vehicles"
+US_EV_MARKET,REACHED_SALES_MILESTONE,1_MILLION,doc_30,US EV Market Passed the 1 Million Sales Mark in 2023
+US_EV_SALES_2023,TOTAL_SALES,1.2_MILLION,doc_30,nearly 1.2 million US vehicle buyers opted for electric vehicles
+US_EV_MARKET_SHARE_2023,SHARE_OF_TOTAL_MARKET,7.6%,doc_30,capturing a 7.6% share of the total US vehicle market in 2023
+US_EV_SALES_Q4_2023,TOTAL_SALES,"317,168",doc_30,"Americans purchasing 317,168 EVs between October and December 2023"
+US_EV_MARKET_SHARE_Q4_2023,SHARE_OF_TOTAL_MARKET,8.1%,doc_30,accounting for 8.1% of all new car sales
+US_EV_AVERAGE_PRICE_2023,AVERAGE_PRICE,"USD_50,798",doc_30,"the average EV price to USD 50,798"
+TESLA_AVERAGE_PRICE_2023,AVERAGE_PRICE,"USD_50,051",doc_30,"the average price for a Tesla vehicle had dropped to USD 50,051"
+US_EV_INCENTIVES_2024,INCENTIVE_INCREASE,TRIPLED,doc_30,"EV incentives experienced a substantial increase, with many models seeing incentives more than triple"
+HYUNDAI_IONIQ5_INCENTIVES_2024,INCENTIVE_PERCENTAGE,18%,doc_30,the Hyundai Ioniq5's incentives had surpassed 18%
+TESLA_MODEL_Y_PRICE_DECREASE_2023,PRICE_DECREASE,21%,doc_30,the Tesla Model Y saw its prices plummet by more than 21% over the past year
+DONALD_TRUMP,REVERSED_POLICY_ON,ELECTRIC_VEHICLES,doc_31,Trump Reverses Course on Electric Vehicles
+DONALD_TRUMP,ENDED,GREEN_NEW_DEAL,doc_31,We will end the Green New Deal
+GREEN_NEW_DEAL,INCLUDED,ELECTRIC_VEHICLE_MANDATE,doc_31,the Green New Deal and we will revoke the electric vehicle mandate
+DONALD_TRUMP,WITHDREW_FROM,PARIS_CLIMATE_AGREEMENT,doc_31,withdrawing from the Paris Climate Agreement
+GREEN_NEW_DEAL,AIMED_TO_ADDRESS,CLIMATE_CHANGE,doc_31,address climate change and economic inequality
+ELECTRIC_VEHICLE_MARKET,BENEFITED_FROM,GOVERNMENT_INCENTIVES,doc_31,government incentives like tax credits and subsidies
+SECONDARY_BATTERY_INDUSTRY,GROWTH_TIED_TO,GOVERNMENT_POLICIES,doc_31,significant growth tied to these policies
+DONALD_TRUMP,ROLLED_BACK,ENVIRONMENTAL_REGULATIONS,doc_31,rolling back environmental regulations
+ELECTRIC_VEHICLE_PURCHASES,HAD_SUBSIDIES_AND_TAX_CREDITS,BIDEN_ADMINISTRATION,doc_31,withdraw subsidies and tax credits for electric vehicle purchases
+LG_ENERGY_SOLUTION,EXPERIENCED_STOCK_PRICE_DECLINE,-4.32%,doc_31,LG Energy Solution (-4.32%)
+CITI_RESEARCH,FORECASTS,GLOBAL_BEV_VOLUME_GROWTH_12%,doc_32,Global BEV volume will grow a modest 12% this year
+GLOBAL_BEV_VOLUME,GROWS_AT,12%,doc_32,Global BEV volume will grow a modest 12% this year
+GLOBAL_PENETRATION,INCREASES_TO,13%,doc_32,Global penetration is seen rising to 13% this year
+US_EV_ADOPTION,REACHES,37%,doc_32,the U.S. at 37% by 2030
+EUROPE_EV_ADOPTION,REACHES,40%,doc_32,Europe at 40% by 2030
+CHINA_EV_ADOPTION,REACHES,48%,doc_32,China at 48% by 2030
+CITI_RESEARCH,FORECASTS,US_EV_PENETRATION_9.1%,doc_32,"the forecast is for 1.47 million units, or 9.1% penetration in 2024"
+CITI_RESEARCH,FORECASTS,US_EV_PENETRATION_13.8%,doc_32,"the forecast is for 2.34 million units, or 13.8% penetration in 2025"
+US_EV_MARKET,ENTERED_STATE,AIR_POCKET,doc_32,the U.S. EV market as having entered an “air pocket”
+CITI_RESEARCH,DEVELOPED_TOOL,EV_PENETRATION_MATRIX,doc_32,Citi’s recently developed EV penetration matrix
+ELECTRIC_VEHICLE_MARKET,EXPECTED_TO_INCREASE_IN,2022,doc_33,The Electric Vehicle (EV) market is expected to really take off in 2022
+ELECTRIC_VEHICLE_SALES,INCREASED_BY,154%,doc_33,China exhibited a 154% growth compared to last year
+ELECTRIC_VEHICLE_SALES,REACHED,6.3M,doc_33,6.3M vehicles have been sold globally in 2021
+GERMANY_ELECTRIC_VEHICLE_MARKET,HAD_MARKET_SHARE_OF,26%,doc_33,Germany closed the year with a 26% market shares
+IDTECHEX,PREDICTS_INCREASE_IN,9.6_TIMES,doc_33,IDTechEx predicts a 9.6-fold increase in BEV & PHEV car sales by 2031
+BATTERY_CAPACITY,INCREASED_BY,81%,doc_33,the average pack capacity for BEV and PHEV cars has increased by 81% in China and Europe
+US_BATTERY_CAPACITY,WAS_HIGHER_THAN,EUROPE_AND_CHINA,doc_33,the average battery capacity has been 43% higher than that of Europe and 71% higher than in China
+SILICON,HAS_CAPACITY_OF,10X_GREATER_THAN_GRAPHITE,doc_33,Silicon and silicon oxides boast a capacity 10x greater than graphite
+IDTECHEX,EXPECTS_INCREASE_IN,21.8_TIMES,doc_33,IDTechEx expects the kWh demand from BEV & PHEV cars to be 21.8 times greater than that of 2020
+ELECTRIC_VEHICLE_MANUFACTURERS,ARE_SCALING_UP_PRODUCTION,OVER_NEXT_10_YEARS,doc_33,Nearly all the constructors have announced scaling up their production and electrification targets over the next 10 years
+CADSI,MEASURED_BY,U.S. automobile dealers,doc_34,Cox Automotive Dealer Sentiment Index (CADSI) reveals that U.S. automobile dealers view the market as increasingly weak
+ECONOMIC_CONDITIONS,IMPACTED_BY,dealer performance,doc_34,"Economic conditions, high interest rates, and political uncertainty were the top factors restraining dealer performance"
+ELECTRIC_VEHICLE_SENTIMENT,SAW,slight uptick in Q3,doc_34,Electric vehicle (EV) sentiment saw a slight uptick in Q3 but remained below last year’s levels
+GOVERNMENT_BACKED_EV_INCENTIVES,IMPACTED,sales,doc_34,government-backed EV incentives are positively impacting sales
+POLITICAL_CLIMATE_CONCERNS,ROSE_TO,44%,doc_34,"Political climate concerns saw a significant rise, with 44% of dealers noting it as a key factor"
+COST_INDEX,HIT,record high of 77,doc_34,"cost index hit a record high of 77, impacting profitability"
+GENERAL_MOTORS,CANCELLED_PARTNERSHIP_WITH,HONDA,doc_35,cancelled plans to pair with Honda to build a line of more affordable EVs
+GENERAL_MOTORS,PHASING_OUT_BY,INTERNAL_COMBUSTION_ENGINES_2035,doc_35,phasing out internal combustion engines by 2035
+TESLA,REPORTED_LOWEST_QUARTERLY_EARNINGS_IN,TWO_YEARS,doc_35,reported its lowest quarterly earnings in two years
+US_EV_MARKET,GREW_BY,51_PERCENT_IN_2023,doc_35,EV sales rose 51% in the first half of 2023
+FORD,DELAYED_INVESTMENT_IN,ELECTRIC_VEHICLES,doc_35,delaying billions of dollars in EV investment
+U.S._ELECTRIC_VEHICLE_SALES,REACHED_NEW_MILESTONE,1_MILLION_ANNUAL_SALES,doc_36,2023 marked the first time annual U.S. EV sales surpassed 1 million
+U.S._ELECTRIC_VEHICLE_SALES,GREW_FROM,"125,000_IN_Q1_2021",doc_36,"EV sales increased from about 125,000 in Q1 2021"
+U.S._ELECTRIC_VEHICLE_SALES_SHARE,INCREASED_TO,10%_IN_Q3_2023,doc_36,the share of new sales that are plug-in electric...reached more than 10% in Q3 2023
+CALIFORNIA_ELECTRIC_VEHICLE_SALES_SHARE,WAS,27%_THROUGH_SEPTEMBER_2023,doc_36,EVs were nearly 27% of sales in the state through September 2023
+CONVENTIONAL_HYBRIDS,TOOK,25_YEARS_TO_REACH_10%_MARKET_SHARE,doc_36,It took about 25 years for hybrids to reach a 10% market share
+ELECTRIC_VEHICLE_ADOPTION,IS_AFFECTED_BY,HIGH_UPFRONT_COSTS,doc_37,"Consumers still face barriers like high upfront costs, range anxiety, and limited charging infrastructure."
+ELECTRIC_VEHICLE_ADOPTION,IS_AFFECTED_BY,RANGE_ANXIETY,doc_37,"Consumers still face barriers like high upfront costs, range anxiety, and limited charging infrastructure."
+ELECTRIC_VEHICLE_ADOPTION,IS_AFFECTED_BY,LIMITED_CHARGING_INFRASTRUCTURE,doc_37,"Consumers still face barriers like high upfront costs, range anxiety, and limited charging infrastructure."
+INFLATION_REDUCTION_ACT,IMPACTS,ELECTRIC_VEHICLE_DEMAND,doc_37,"With tax credits and other provisions, the Inflation Reduction Act is expected to impact EV demand and margins, according to insights from industry experts."
+SEMICONDUCTOR_CHIPS,ARE_USED_IN,VEHICLE_SYSTEMS,doc_37,"Car chips, also known as semiconductor chips, play a vital role in a variety of vehicle systems, from managing engine performance to ensuring safety through advanced driver-assistance systems."
+SEMICONDUCTOR_CHIPS,ENABLE,AUTOMATIC_BRAKING,doc_37,"These chips enable features that are now considered standard by consumers, including automatic braking, lane-keeping assistance, and smartphone integration."
+SEMICONDUCTOR_CHIPS,ENABLE,LANE_KEEPING_ASSISTANCE,doc_37,"These chips enable features that are now considered standard by consumers, including automatic braking, lane-keeping assistance, and smartphone integration."
+SEMICONDUCTOR_CHIPS,ENABLE,SMARTPHONE_INTEGRATION,doc_37,"These chips enable features that are now considered standard by consumers, including automatic braking, lane-keeping assistance, and smartphone integration."
+CAR_CHIP_SHORTAGE,ORIGINATED_DURING,COVID_19_PANDEMIC,doc_37,"The ongoing car chip shortage, which originated during the COVID-19 pandemic, continues to impact the auto industry’s production capacity."
+AUTO_INDUSTRY,IS_IMPACTED_BY,ELEVATED_INTEREST_RATES,doc_37,"Moving into 2024, the trends shaping the auto industry include the car chip shortage, shifts in labor dynamics, ongoing inflation, supply chain issues, elevated interest rates, and the changing landscape of vehicle ownership."
+DONALD_TRUMP,HAS_STATEMENT,EV_FANS_SHOULD_ROT_IN_HELL,doc_38,"said EV fans should ""rot in hell"""
+DONALD_TRUMP,HAS_STATEMENT,EV_POLICIES_CREATE_ECONOMIC_BLOODBATH,doc_38,"predicted that President Biden's EV-friendly policies would ""create an economic bloodbath"""
+DONALD_TRUMP,HAS_STATEMENT,EV_SUITABLE_FOR_SMALL_SLICE_OF_POPULATION,doc_38,"believes that electric vehicles are only suitable for a ""small slice"" of the population"
+J_D_VANCE,HAS_STATEMENT,END_EV_TAX_INCENTIVES,doc_38,has not walked back any of his earlier statements about ending the present tax incentives
+REPUBLICAN_PARTY,OPPOSES,ELECTRIC_VEHICLES,doc_38,opposition to EVs are becoming a key part of the Republican Party platform
+REPUBLICAN_PARTY,OPPOSES,GOVERNMENT_SUBSIDIES_FOR_EVS,doc_38,opposition to government subsidies and emissions goals designed to encourage EV adoption
+JOE_BIDEN,HAS_POLICY,EV_FRIENDLY_POLICIES,doc_38,President Biden's EV-friendly policies
+ELON_MUSK,ENDORSED,DONALD_TRUMP,doc_38,endorsed Donald Trump in exchange for softening his hardline stance on EVs
+TESLA,LED_BY,ELON_MUSK,doc_38,Tesla CEO Elon Musk
+AAA,REPORTED,GAS_PRICE_INCREASE,doc_38,reported a 46 percent increase in gas prices from January 2021 to July
+ELECTRIC_VEHICLE_MARKET,EXPECTED_TO_ACCOUNT_FOR,23%_OF_NEW_CAR_SALES_WORLDWIDE,doc_39,EVs are expected to account for 23% of all new car sales worldwide by 2025.
+GLOBAL_SPENDING_ON_PASSENGER_ELECTRIC_VEHICLES,REACHED,$388_BILLION_IN_2022,doc_39,global spending on passenger EVs reaching $388 billion in 2022
+ELECTRIC_VEHICLE_ADOPTION_IN_US,HAS,3%_OF_CAR_OWNERS,doc_39,"The US has the lowest adoption of EVs, with only 3% of car owners driving an EV"
+ELECTRIC_VEHICLE_ADOPTION_IN_SINGAPORE,HAS,10%_OF_DRIVERS,doc_39,"Singapore has the highest adoption, with 10% of its drivers using EVs"
+PRIMARY_CARS_IN_USE_THAT_ARE_ELECTRIC_VEHICLES_IN_UK,ARE,5%_OF_CARS,doc_39,The percentage of primary cars in use that are EVs is 5% in both the UK
+PRIMARY_CARS_IN_USE_THAT_ARE_ELECTRIC_VEHICLES_IN_GERMANY,ARE,5%_OF_CARS,doc_39,The percentage of primary cars in use that are EVs is 5% in both the UK and Germany
+CAR_OWNERS_IN_US,PREFER,GASOLINE_CARS,doc_39,"In the US, the most popular option is still a gasoline car (58%)"
+CAR_OWNERS_IN_SINGAPORE,PREFER,ELECTRIC_VEHICLES,doc_39,EVs are the most popular option for the next car purchase in Singapore
+GEN_Z_IN_SINGAPORE,ACCOUNT_FOR,42%_OF_THOSE_CONSIDERING_ELECTRIC_VEHICLES,doc_39,"Among those who prefer to buy an EV next, 42% in Singapore are Gen-Z"
+BOOMERS_IN_GERMANY,ACCOUNT_FOR,27%_OF_THOSE_CONSIDERING_ELECTRIC_VEHICLES,doc_39,"In Germany, unlike the other three markets, boomers account for the majority (27%) of those who are considering an EV"
+EIA,PROVIDES_DATA_ON,ENERGY_CONSUMPTION,doc_4,Estimated U.S. Consumption of Electricity by Light-Duty Electric Vehicle Types
+EIA,TRACKS,GREENHOUSE_GAS_EMISSIONS,doc_4,"Greenhouse gas data, voluntary reporting, electric power plant emissions"
+EIA,OFFERS,FINANCIAL_MARKET_ANALYSIS,doc_4,Financial market analysis and financial data for major energy companies
+EIA,PUBLISHES,ENERGY_FORECASTS,doc_4,"Monthly and yearly energy forecasts, analysis of energy topics"
+EIA,PROVIDES,OPEN_SOURCE_CODE,doc_4,"EIA's open source code, available on GitHub"
+EIA,COLLECTS_DATA_THROUGH,SURVEYS,doc_4,Forms EIA uses to collect energy data including descriptions
+EIA,OFFERS,EMAIL_SUBSCRIPTIONS,doc_4,Sign up for email subscriptions to receive messages about specific EIA products
+EIA,PUBLISHES,REPORTS,doc_4,Reports requested by congress or otherwise deemed important
+EIA,TRACKS,GENERATING_UNIT_ADDITIONS,doc_4,Generating unit additions
+EIA,TRACKS,GENERATING_UNIT_RETIREMENTS,doc_4,Generating unit retirements
+GOLDMAN_SACHS,ANALYST_OF,KOTA_YUZAWA,doc_40,Goldman Sachs Research analyst Kota Yuzawa
+ELECTRIC_VEHICLES,SALES_TREND_OF,SLOWING_DOWN,doc_40,Sales momentum for electric vehicles (EVs) is slowing globally
+HYBRID_ELECTRIC_VEHICLES,COMPETITOR_OF,ELECTRIC_VEHICLES,doc_40,hybrids (HEVs) and plug-in hybrids (PHEVs) are proving more competitive than first thought
+KOTA_YUZAWA,EXPECTS,GRADUAL_GROWTH_OF_ELECTRIC_VEHICLES,doc_40,the team also expects demand for EVs to gradually grow amid the pursuit of carbon neutrality
+USED_ELECTRIC_VEHICLES,PRICE_TREND_OF,FALLING,doc_40,EV used car prices have fallen sharply in recent months
+RAPID_CHARGING_STATIONS,SHORTAGE_OF,GLOBAL_ELECTRIC_VEHICLE_MARKET,doc_40,a shortage of rapid-charging stations
+ELECTRIC_VEHICLES,FORECAST_OF,21_PERCENT_YEAR_OVER_YEAR_INCREASE,doc_40,our base-case scenario still calls for EV sales volume to rise 21% year-over-year in 2024
+HYBRID_ELECTRIC_VEHICLES,PAYBACK_PERIOD_OF,THREE_YEARS,doc_40,we estimate the payback period for HEVs at just over three years
+CHINA,IMPACTS,GLOBAL_ELECTRIC_VEHICLE_MARKET,doc_40,How is China impacting the global EV market?
+CHINA,EXPORTS,ELECTRIC_VEHICLES,doc_40,China aims both to expand domestic EV uptake and export EVs to overseas markets
+SEIA,FOUNDED_IN,1974,doc_41,"Founded in 1974, SEIA is the national trade association for the solar and solar + storage industries"
+SEIA,MEMBER_COMPANIES,1200,doc_41,"SEIA works with its 1,200 member companies and other strategic partners to fight for policies that create jobs in every community"
+SOLAR_INDUSTRY,PRIVATE_INVESTMENT,60 billion,doc_41,"In 2023, the solar industry generated over $60 billion of private investment in the American economy"
+SOLAR_INDUSTRY,WORKFORCE_SIZE,280000,doc_41,"As of 2023, nearly 280,000 Americans work in solar at more than 10,000 companies in every U.S. state"
+SOLAR_CAPACITY,INSTALLED_NATIONWIDE,219 GW,doc_41,"There are now over 219 gigawatts (GW) of solar capacity installed nationwide, enough to power over 37 million homes"
+SOLAR_CAPACITY,ANNUAL_GROWTH_RATE,26%,doc_41,"In the last decade, solar deployments have experienced an average annual growth rate of 26%"
+SOLAR_INDUSTRY,AVERAGE_RESIDENTIAL_SYSTEM_COST,25000,doc_41,"An average-sized residential system has dropped from a pre-incentive price of $40,000 in 2010 to roughly $25,000 today"
+SOLAR_INDUSTRY,UTILITY_SCALE_PRICES,16-35/MWh,doc_41,"recent utility-scale prices range from $16/MWh – $35/MWh, competitive with all other forms of generation"
+SOLAR_INDUSTRY,COST_DECLINE,40%,doc_41,"The cost to install solar has dropped by nearly 40% over the last decade, leading the industry to expand into new markets and deploy thousands of systems nationwide"
+SEIA,PRESIDENT_AND_CEO,Abigail Ross Hopper,doc_41,"Following is a statement from Abigail Ross Hopper, president and CEO of the Solar Energy Industries Association (SEIA)"
+CHINA,IS_TOP_EV_MANUFACTURER,TRUE,doc_42,China is currently the world's top EV manufacturer
+JOE_BIDEN,WAS_SWORN_IN_AS_PRESIDENT,JANUARY_20_2021,doc_42,"On January 20, 2021, Joe Biden was sworn in as the 46th president of the United States"
+BIDEN_ADMINISTRATION,HAS_POLICY_TOWARD,CHINA,doc_42,the direction of the new White House administration’s policy toward China
+US_CHINA_RELATIONS,HIT_LOW_POINT_UNDER,TRUMP_ADMINISTRATION,doc_42,"US-China relations, which had hit a low point under the outgoing Trump administration"
+CHINA,ANNOUNCED_COUNTERMEASURES_AGAINST,US_DEFENSE_FIRMS,doc_42,China Announces Countermeasures Against U.S. Defense Firms and Executives
+CHINA,ANNOUNCED_RETALIATORY_EXPORT_CONTROLS_ON,GALLIUM_AND_GERMANIUM_AND_ANTIMONY,doc_42,"China announces retaliatory export controls on gallium, germanium, and antimony"
+BIS,PUBLISHED_INTERIM_FINAL_RULE,OCTOBER_2022,doc_42,"In October 2022, BIS published an interim final rule (IFR) to restrict the PRC’s ability to both purchase and manufacture certain high-end semiconductors"
+CHINA,OPPOSED_US_MOVE,TRUE,doc_42,China’s Ministry of Commerce has firmly opposed the move
+CHINA,HAS_ELECTRIC_VEHICLE_PRODUCTION_SHARE,62%,doc_43,China accounted for 62 percent of global EV production
+CHINA,HAS_ELECTRIC_VEHICLE_SALES_SHARE,59%,doc_43,China accounted for 59 percent of global EV sales
+CHINA,HAS_BATTERY_MANUFACTURING_CAPACITY,0.9 TERAWATT_HOURS,doc_43,China’s battery manufacturing capacity in 2022 stood at 0.9 terawatt hours
+CHINA,HAS_GLOBAL_BATTERY_PRODUCTION_SHARE,77%,doc_43,China’s battery manufacturing capacity in 2022 stood at 77 percent of the global share
+CATL,HAS_GLOBAL_BATTERY_PRODUCTION_SHARE,ONE_HALF,doc_43,CATL and FDB account for over one-half of global EV battery production
+CHINA,HAS_SUBSIDY_SPENDING,$230 BILLION,doc_43,China’s lavish expenditure of over $230 billion in subsidies to the sector from 2009 to 2023
+CHINA,HAS_RESEARCH_AND_DEVELOPMENT_INVESTMENT,WORLD_LEADING_LEVELS,doc_43,world-leading levels of public research and development (R&D) investment in EVs
+CHINA,HAS_ELECTRIC_CHARGING_INFRASTRUCTURE,AGGRESSIVE_DEPLOYMENT,doc_43,aggressive deployment of electric charging infrastructure
+CHINA,HAS_CONSUMER_INCENTIVES,FREE_VEHICLE_LICENSES,doc_43,consumer incentives to purchase EVs (such as free vehicle licenses)
+CHINA,HAS_NATIONAL_PRIORITY,ELECTRIC_VEHICLE_COMPETITIVENESS,doc_43,The Chinese government—at both the federal and provincial levels—has made EV competitiveness a national priority
+AMERICANS,CONSIDER_ELECTRIC_VEHICLE,38%,doc_44,38% say they’re very or somewhat likely to seriously consider an electric vehicle
+ELECTRIC_VEHICLE_OWNERS,CONSIDER_ELECTRIC_VEHICLE_NEXT_PURCHASE,68%,doc_44,A majority of this group (68%) says they are very or somewhat likely to seriously consider it
+ELECTRIC_VEHICLE_INTERESTED,REASONS_HELP_ENVIRONMENT,72%,doc_44,helping the environment (72%) and saving money on gas (70%) are major reasons why
+ELECTRIC_VEHICLE_INTERESTED,REASONS_SAVE_MONEY_ON_GAS,70%,doc_44,helping the environment (72%) and saving money on gas (70%) are major reasons why
+BIDEN_ADMINISTRATION,SET_ASIDE_FUNDS_FOR_EV_CHARGING_STATIONS,$5 BILLION,doc_44,"In September 2022, the Biden administration set aside $5 billion to create a network of EV charging stations"
+AMERICANS,CONFIDENCE_IN_EV_INFRASTRUCTURE,17%,doc_44,Some 17% say they are extremely or very confident this will happen
+REPUBLICANS,CONFIDENCE_IN_EV_INFRASTRUCTURE,26%,doc_44,74% say they have not too much or no confidence at all in this
+DEMOCRATS,CONFIDENCE_IN_EV_INFRASTRUCTURE,66%,doc_44,34% of Democrats and Democratic leaners say the same
+CONFIDENT_IN_EV_INFRASTRUCTURE,LIKELY_TO_CONSIDER_ELECTRIC_VEHICLE,68%,doc_44,"Among those who are extremely or very confident that the U.S. will build the infrastructure needed to support EVs, 68% say they would be at least somewhat likely to consider purchasing an EV"
+ROBERT_HEPPENSTALL,WORKED_AT,AMERICAN_AIRLINES,doc_45,Experience: American Airlines
+ROBERT_HEPPENSTALL,EDUCATED_AT,THE_UNIVERSITY_OF,doc_45,Education: The University of
+ROBERT_HEPPENSTALL,WORKED_WITH,DELTA_AIR_LINES,doc_45,Customer Experience Design at Delta Air Lines
+ROBERT_HEPPENSTALL,BOARD_MEMBER_OF,RIES_HOLDINGS_LLC,doc_45,"Board Member RIES HOLDINGS, LLC"
+ROBERT_HEPPENSTALL,HAS_ROLE,CUSTOMER_EXPERIENCE_INSIGHTS_ANALYTICS_LEADER,doc_45,"Customer Experience, Insights & Analytics Leader"
+ROBERT_HEPPENSTALL,WORKED_AS,AVIATION_PROFESSIONAL,doc_45,Experienced Aviation Professional
+ROBERT_HEPPENSTALL,RECOMMENDED_BY,4_PEOPLE,doc_45,4 people have recommended Robert
+ROBERT_HEPPENSTALL,WORKED_WITH,ROB,doc_45,I had the opportunity to work with Rob for almost two years.
+ROBERT_HEPPENSTALL,HAS_SKILL,STRATEGIC_THINKING,doc_45,"He brings ideas to the table, finds ways to build buy-in and get things done"
+ROBERT_HEPPENSTALL,HAS_QUALITY,CARING_LEADER,doc_45,"Rob is a caring leader, has an incredible mind"
+EIA,PUBLISHES,MONTHLY_ENERGY_REVIEW,doc_46,A publication of recent and historical U.S. energy statistics.
+MONTHLY_ENERGY_REVIEW,INCLUDES_DATA_ON,TOTAL_ENERGY_PRODUCTION,doc_46,"This publication includes total energy production, consumption, stocks, and trade;"
+EIA,OFFERS,API_ACCESS,doc_46,"EIA's free and open data available as API, Excel add-in, bulk files, and widgets"
+MONTHLY_ENERGY_REVIEW,INCLUDES_DATA_ON,RENEWABLE_ENERGY,doc_46,"overviews of petroleum, natural gas, coal, electricity, nuclear energy, renewable energy, and carbon dioxide emissions;"
+EIA,TRACKS,ELECTRIC_VEHICLE_USE,doc_46,7.6Electricity end use and electric vehicle use; Available
+EIA,PROVIDES,ENERGY_FORECASTS,doc_46,"Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports."
+COX_AUTOMOTIVE,RELEASED_REPORT,CADSI,doc_47,The latest Cox Automotive Dealer Sentiment Index (CADSI) remained stable from Q1 to Q2 2024
+CADSI,TRACKS_SENTIMENT_OF,US_AUTO_DEALERS,doc_47,The latest Cox Automotive Dealer Sentiment Index (CADSI) remained stable from Q1 to Q2 2024
+US_AUTO_MARKET,HAS_INTEREST_RATE,RECENT_PEAK,doc_47,we believe interest rates have likely hit a ceiling
+US_AUTO_MARKET,HAS_INVENTORY_LEVEL,REASONABLE_LEVELS,doc_47,inventory has returned to reasonable levels
+CADSI,HAS_COST_INDEX,RECORD_HIGH,doc_47,"The cost index in Q2 is at a record high, matching the peak in Q2 2022"
+US_EV_CHARGING_MARKET,REQUIRES_GROWTH_RATE,TENFOLD,doc_48,grow nearly tenfold to satisfy the charging needs
+US_EV_CHARGING_MARKET,EXPECTED_VALUE_2040,$65 BILLION,doc_48,revenues of about $65 billion in 2040
+CHARGE_POINT_OPERATORS,MARKET_SHARE_2040,65%,doc_48,account for the bulk of the market’s value... 65% in 2040
+HARDWARE_PROVIDERS,MARKET_SHARE_2040,20%,doc_48,hardware providers’ share... 20% in 2040
+US_CHARGE_POINTS,EXPECTED_NUMBER_2030,35 MILLION,doc_48,the number of charge points... 35 million in 2030
+SINGLE_UNIT_RESIDENTIAL,EXPECTED_CHARGE_POINTS_2030,22 MILLION,doc_48,single-unit residential segments... 22 million by 2030
+MULTI_UNIT_RESIDENTIAL,EXPECTED_CHARGE_POINTS_2030,6 MILLION,doc_48,multi-unit residential segments... 6 million by 2030
+US_ELECTRIC_VEHICLES,EXPECTED_NUMBER_2030,27 MILLION,doc_48,the number of EVs in the US will climb... 27 million by 2030
+US_ELECTRIC_VEHICLES,EXPECTED_NUMBER_2040,92 MILLION,doc_48,the number of EVs in the US will climb... 92 million by 2040
+AT_WORK_CHARGING,EXPECTED_MARKET_SHARE_2030,17%,doc_48,the at-work segment... about 17% in 2030
+UNITED_KINGDOM,HAS_REGION,WALES,doc_49,Wales and Northern Ireland emerged as the regions most affected by Brexit and COVID-19
+UNITED_KINGDOM,HAS_REGION,NORTHERN_IRELAND,doc_49,Wales and Northern Ireland emerged as the regions most affected by Brexit and COVID-19
+UNITED_KINGDOM,HAS_INDUSTRY,FINANCE_INDUSTRY,doc_49,"industries such as finance, science, and health demonstrated an increased contribution to the UK’s total GDP"
+UNITED_KINGDOM,HAS_INDUSTRY,SCIENCE_INDUSTRY,doc_49,"industries such as finance, science, and health demonstrated an increased contribution to the UK’s total GDP"
+UNITED_KINGDOM,HAS_INDUSTRY,HEALTH_INDUSTRY,doc_49,"industries such as finance, science, and health demonstrated an increased contribution to the UK’s total GDP"
+UNITED_KINGDOM,HAS_INDUSTRY,ACCOMMODATION_INDUSTRY,doc_49,"industries such as accommodation, construction, and wholesale trade particularly impacted in terms of earnings and employment levels"
+UNITED_KINGDOM,HAS_INDUSTRY,CONSTRUCTION_INDUSTRY,doc_49,"industries such as accommodation, construction, and wholesale trade particularly impacted in terms of earnings and employment levels"
+UNITED_KINGDOM,HAS_INDUSTRY,WHOLESALE_TRADE_INDUSTRY,doc_49,"industries such as accommodation, construction, and wholesale trade particularly impacted in terms of earnings and employment levels"
+BREXIT,IMPACTED,UNITED_KINGDOM_ECONOMY,doc_49,"The economic landscape of the United Kingdom has been significantly shaped by the intertwined issues of Brexit, COVID-19, and their interconnected impacts"
+COVID_19,IMPACTED,UNITED_KINGDOM_ECONOMY,doc_49,"The economic landscape of the United Kingdom has been significantly shaped by the intertwined issues of Brexit, COVID-19, and their interconnected impacts"
+TRADE,WAS_IMPACTED_BY,BREXIT,doc_49,"Notably, trade experienced the most significant decline following both Brexit and the COVID-19 pandemic"
+US_BEV_PENETRATION,INCREASES_TO,37%,doc_5,"Such a pace would lift global EV adoption to 33% by 2030, with the U.S. at 37%"
+EUROPE_BEV_PENETRATION,INCREASES_TO,40%,doc_5,"Such a pace would lift global EV adoption to 33% by 2030, with the U.S. at 37%, Europe at 40%"
+CHINA_BEV_PENETRATION,INCREASES_TO,48%,doc_5,"Such a pace would lift global EV adoption to 33% by 2030, with the U.S. at 37%, Europe at 40% and China at 48%"
+CITI_RESEARCH,DEVELOPED,EV_PENETRATION_MATRIX,doc_5,The report presents Citi’s recently developed EV penetration matrix
+EV_PENETRATION_MATRIX,FORECASTS,1.47_MILLION_UNITS_OF_NEW_EV_SALES,doc_5,"Applying the matrix to their 2024–25 EV sales forecasts, the authors forecast 1.47 million units of new EV sales"
+US_EV_MARKET,ENTERED,AIR_POCKET,doc_5,"The authors characterize the U.S. EV market as having entered an “air pocket,”"
+SEVEN_NAMEPLATES,ACCOUNT_FOR,70%_OF_TOTAL_SALES,doc_5,seven nameplates account for around 70% of total sales
+AMERICANS,EMPLOYED_IN,AUTO_PARTS_AND_REPAIRING_CARS,doc_50,Far more Americans are employed making auto parts and repairing cars
+AMERICANS,EMPLOYED_IN,ASSEMBLING_VEHICLES,doc_50,than in assembling vehicles
+AUTO_INDUSTRY,BASED_ON,GAS-POWERED_VEHICLES,doc_50,an auto industry based on gas-
+EU-US_RELATIONS,AFFECTED_BY,INFLATION_REDUCTION_ACT,doc_50,EU-US relations after the Inflation Reduction Act
+International Equities,OFFER,Diversification,doc_51,international equities offer investors the chance to diversify beyond expensive U.S. markets.
+Electric Vehicle Supply Chain,RELATED_TO,Renewable Energy,doc_51,"pockets of opportunities do exist, particularly among private companies prioritizing shareholder returns and belonging to innovative sectors linked to business technology (automation, software) or the renewable energy and electric vehicle supply chain."
+China,STUCK_IN,Cyclical Storm,doc_51,"Despite coordinated stimulus leading to a 30% tactical rebound in Chinese equities in 3Q, China remains stuck in its cyclical storm."
+European Equities,DEPENDENT_ON,Rebound in China,doc_51,"A shift in sentiment and earnings for European equities will depend largely on a rebound in China, a manufacturing upturn or stronger consumer spending."
+European Central Bank,PROVIDE_SUPPORT,Businesses,doc_51,"Additional European Central Bank (ECB) easing should eventually provide some support, especially for businesses that rely more on bank lending."
+Japan,MOVING_OUT_OF,Deflation,doc_51,"Japan, for instance, is moving out of a long period of deflation, stagnant nominal growth and negative rates."
+Japan,SUPPORTING,Corporate Governance Reforms,doc_51,"Japan’s corporate governance reforms, leading to record-high buyback announcements and more M&A activity, should continue supporting flows and returns as its valuation discount fades."
+India,EXPECTED_TO_MAINTAIN,Strong Earnings Momentum,doc_51,India is expected to maintain strong earnings momentum due to falling rates and robust services export growth.
+U.S. 10-Year Yields,RISK_OF_DISRUPTIVE_RISE,Deficit and Inflation Concerns,doc_51,There is risk of a more disruptive rise in U.S. 10-year yields driven by deficit and inflation concerns.
+Electric Vehicle Supply Chain,LINKED_TO,Business Technology,doc_51,"pockets of opportunities do exist, particularly among private companies prioritizing shareholder returns and belonging to innovative sectors linked to business technology (automation, software) or the renewable energy and electric vehicle supply chain."
+Samara Cohen,AUTHORED,Market Insights Getting exposure to digital assets via the bitcoin bridge,doc_52,"Samara Cohen, Jan 13, 2025"
+Jay Jacobs,AUTHORED,Thematic Outlook: AI and geopolitics forge new paths,doc_52,"Jay Jacobs, Nov 19, 2024"
+Kristy Akullian,AUTHORED,Commodity Market Insights 2025 Investment Directions: Navigating Market Trends,doc_52,"Kristy Akullian, CFA, Jan 06, 2025"
+Karen Veraa-Perry,AUTHORED,Fed outlook 2025: Key insights for fixed income investors,doc_52,"Karen Veraa-Perry, CFA, Dec 19, 2024"
+Gargi Chaudhuri,AUTHORED,Positioning around the U.S. election,doc_52,"Gargi Chaudhuri, Nov 06, 2024"
+Kristy Akullian,AUTHORED,Are gold and oil effective hedging tools for investors?,doc_52,"Kristy Akullian, CFA, Nov 01, 2024"
+Daniel Prince,AUTHORED,Got diversification? Access the 20 biggest U.S. stocks,doc_52,"Daniel Prince, CFA, Oct 24, 2024"
+Kristy Akullian,AUTHORED,2024 Fall Investment Directions,doc_52,"Kristy Akullian, CFA, Sep 24, 2024"
+Kristy Akullian,AUTHORED,What does a Fed rate cut mean for investors?,doc_52,"Kristy Akullian, CFA, Sep 18, 2024"
+ENERGY STOCKS,LAGGED,S&P 500,doc_53,"Energy stocks significantly lagged the broader S&P 500, which gained 25% in 2024."
+ENERGY DEMAND,LAGGING,GLOBAL OIL DEMAND,doc_53,"“The oil market is one that remains well supplied but isn’t well demanded,” says Haworth."
+OIL SUPPLY,INCREASED,OPEC+,doc_53,"“In part, it reflects concern that Oil Petroleum Exporting Countries+ (OPEC+) may soon boost production, which would add to an already solid supply situation.”"
+ENERGY PRICES,PEAKED,2022,doc_53,Energy prices peaked in 2022 as demand surged with the end of COVID-related shutdowns and the onset of the Russia-Ukraine war.
+OIL PRICES,MOVED_ABOVE,$80/barrel,doc_53,"Oil prices moved above $80/barrel by mid-March 2024,"
+NATURAL GAS PRICES,ROSE,30%,doc_53,"Natural gas prices rose more than 30% in 2024,"
+ENERGY SECTOR,FELL,10%,doc_53,The S&P 500 energy sector fell by nearly 10% in December 2024.
+OIL DRILLING,INCREASED,U.S,doc_53,"“The incoming Trump administration's indications that it supports increased U.S. oil drilling would also result in more supply,” notes Haworth."
+ENERGY SECTOR,UP,20%,doc_53,"On the strength of standout performance prior to 2023, the energy sector is up more than 20% per year for the three-year period ending December 2024,"
+S&P 500 ENERGY SECTOR,ENDED,5.72%,doc_53,"At year’s end, the S&P 500 energy sector, which was up close to 20% at its peak, ended 2024 with a return of just 5.72%"
+EUROPEAN COMMISSION,AIMS_TO,PUT_AT_LEAST_30M_ZERO_EMISSION_VEHICLES_ON_ROADS,doc_54,"The European Commission hopes to redress some of the damage by putting at least 30 million zero-emission vehicles on Europe’s roads by 2030,"
+EUROPEAN COMMISSION,AIMS_TO,DEPLOY_THREE_MILLION_CHARGE_POINTS,doc_54,"The European Commission hopes to redress some of the damage by putting at least 30 million zero-emission vehicles on Europe’s roads by 2030, along with three million charge points."
+EUROPEAN COMMISSION,AIMS_TO,DEPLOY_AUTOMATED_MOBILITY,doc_54,It aims for 100 climate-neutral European cities and large-scale deployment of automated mobility.
+EUROPEAN COMMISSION,HOPES_TO_REDESS,GREENHOUSE_GAS_EMISSIONS,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+EUROPEAN COMMISSION,HOPES_TO_REDESS,CITY_POLLUTION,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+EUROPEAN COMMISSION,HOPES_TO_REDESS,PREMATURE_DEATHS,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+EUROPE,ACCOUNTS_FOR,GREENHOUSE_GAS_EMISSIONS,doc_54,"Right now, road transport accounts for almost one-quarter of Europe’s total greenhouse gas (GHG) emissions."
+EUROPE,ACCOUNTS_FOR,CITY_POLLUTION,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+EUROPE,ACCOUNTS_FOR,PREMATURE_DEATHS,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+EUROPEAN_COMMISSION,HOPES_TO_REDESS,GREENHOUSE_GAS_EMISSIONS,doc_54,"Right now, road transport accounts for almost one-quarter of Europe’s total greenhouse gas (GHG) emissions."
+EUROPEAN_COMMISSION,HOPES_TO_REDESS,CITY_POLLUTION,doc_54,"It is the main cause of pollution in cities and accounts for more than 400,000 premature deaths in Europe every year."
+Global manufacturing,IMPROVING,excess inventories,doc_55,Global manufacturing is also on the mend after several years of drag from excess inventories
+household spending,KEY_GROWTH_ENGINE,growth,doc_55,US household spending has been a key growth engine
+EU and UK,HOUSEHOLD_SAVING_RATE_STABILIZING,historical levels,doc_55,we expect EU and UK household saving rates to at least stabilize or decline toward historical levels
+CHINA,IS_LEADING_EXPORTER_OF,PASSENGER_CARS,doc_56,"Today, the country is the world’s leading exporter of passenger cars."
+CHINA,HAS_DOMESTIC_COMPETITION,WESTERN_BRANDS,doc_56,"The domestic competition is gaining on them with better technology, longer battery ranges, and lower price points."
+ELON_MUSK,ACKNOWLEDGES_CHINA_AS_COMPETITIVE,CHINA,doc_56,has grudgingly acknowledged that its auto manufacturers are “the most competitive car companies in the world.”
+VIRGINIE LAMBERT,WORKS_AT,ALLIANZ GLOBAL INVESTORS,doc_57,"Global CIO equities, Managing Director at Allianz Global Investors"
+CHINA,IS_ATTRACTIVE_FOR_INVESTORS,BASED_ON_VALUATION,doc_57,"On China, based on valuation, stabilising consumption and deflation, it is attractive for investors looking for a diversifying exposure."
+CHINA,HAS_POWER_OF_INNOVATION,ACROSS_MULTIPLE_SECTORS,doc_57,"The ‘Power of Innovation’ there across multiple sectors such as tech, healthcare, and infrastructure is underestimated."
+CHINA,HAS_GDP_GROWTH,5.2%,doc_57,China's GDP growth exceeded projections at 5.2%
+EUROZONE,HAS_GDP_GROWTH,0.4%,doc_57,Eurozone GDP growth surprised with 0.4% (vs. expected recession)
+VIRGINIE LAMBERT,APPEARED_ON,BLOOMBERG TV,doc_57,"It was a pleasure to appear on Bloomberg TV, as always, with insightful and thoughtful discussion."
+ALLIANZ GLOBAL INVESTORS,IS_REGISTERED_AS,REGISTERED_VALUER,doc_57,"Allianz Global Investors CA, CS, Registered Valuer, Business Valuation, Valuation of M&A and Complex Securities."
+CHINA,REQUIRES_CAUTION,TACTICAL_OPPORTUNITIES,doc_57,China offers tactical opportunities but requires caution.
+CAR_PRICE,IS_AROUND,730,doc_58,vehicle in the United States to around $730.
+GLOBAL_GROWTH,DEPENDS_ON,RESILIENT_US,doc_58,Global growth dependent on a resilient US.
+EQUITY_MARKETS,SOFTEN,CORPORATE_EARNINGS,doc_58,"Corporate earnings outlook softens, but remains solid"
+AUTO_SALES,SOFTENED,INTEREST_RATES,doc_58,Auto sales softened as interest rates jumped
+LUXURY_GOODS,UNCERTAIN,CHINA_SPENDING_SLUMP,doc_58,A spending slump in China spells uncertainty for luxury goods
+CARL_KAWAJA,IS,EQUITY_PORTFOLIO_MANAGER,doc_58,He is chair of Capital Research and Management Company
+IRFAN_FURNITUREWALA,IS,EQUITY_PORTFOLIO_MANAGER,doc_58,He earned an MBA from Wharton
+DREW_MACKLIS,IS,EQUITY_INVESTMENT_ANALYST,doc_58,He holds an MBA from Harvard Business School
+JULIE_WANG_CHOU,COVERS,EUROPEAN_LUXURY_GOODS,doc_58,She has 19 years of investment industry experience
+CAPITAL_GROUP,IS,INVESTMENT_MANAGEMENT_COMPANY,doc_58,He is chair of Capital Research and Management Company
+CHINA,ECONOMIC_PRESSURE,DEFLATIONARY,doc_59,Deflationary pressure from competitive Chinese EV
+OPEC,OIL_PRICE_PROJECTION,ELEVATED,doc_59,oil prices are expected to remain elevated
+OPEC,PRODUCTION_CUTS,2024,doc_59,OPEC+ countries’ agreement to extend production cuts until the end of 2024
+EQUITY_MANAGERS,VIEW_ON_RISK,CRITICAL,doc_59,we believe that the views of specialist managers are critical to exploiting both risk and opportunity
+EQUITY_MANAGERS,VIEW_ON_OPPORTUNITY,CRITICAL,doc_59,we believe that the views of specialist managers are critical to exploiting both risk and opportunity
+EQUITY_MANAGERS,REGIONAL_FOCUS,GLOBAL,doc_59,across the globe
+EQUITY_MANAGERS,REGIONAL_FOCUS,EUROPE,doc_59,across the globe
+EQUITY_MANAGERS,REGIONAL_FOCUS,LATIN_AMERICA,doc_59,across the globe
+U.S,HAS_INVESTMENTS,$188 BILLION,doc_6,The report finds that in the last nine years manufacturers have announced $188 billion in investments in electric vehicle and EV battery manufacturing in the U.S.
+U.S,HAS_JOBS,"195,000",doc_6,"The report finds that in the last nine years manufacturers have announced $188 billion in investments in electric vehicle and EV battery manufacturing in the U.S. and 195,000 direct EV-related U.S. jobs."
+Georgia,HAS_ELECTRIC_VEHICLE_INVESTMENTS,$31.2 BILLION,doc_6,"Today’s report finds that Georgia continues to lead the states in both EV investments ($31.2 billion) and announced jobs (38,700)."
+Michigan,HAS_ELECTRIC_VEHICLE_INVESTMENTS,$20 BILLION,doc_6,"Michigan has more than $20 billion in announced manufacturing investments,"
+North Carolina,HAS_ELECTRIC_VEHICLE_INVESTMENTS,$19 BILLION,doc_6,North Carolina showed a meteoric increase of $9 billion in announced EV investments in the last six months – to more than $19 billion today.
+Illinois,HAS_ELECTRIC_VEHICLE_INVESTMENTS,TOP TEN,doc_6,Illinois also showed steep increases in both EV investments and announced jobs and is now in the top ten U.S. states for both.
+U.S,WILL_PRODUCE,2027,doc_6,"Based solely on concrete announcements already made today, by 2027 U.S. manufacturing facilities will be able to produce:"
+U.S,OUTPACES,OTHER_REGIONS,doc_6,"EDF also just released a separate analysis, Recent EV manufacturing investments in the U.S. are outpacing every other region,"
+Environmental Defense Fund,HAS_MEMBERS,3 MILLION,doc_6,"One of the world’s leading international nonprofit organizations, Environmental Defense Fund (edf.org) creates transformational solutions to the most serious environmental problems. To do so, EDF links science, economics, law, and innovative private-sector par"
+Environmental Defense Fund,OPERATES_IN,28 COUNTRIES,doc_6,"EDF’s scientists, economists, attorneys and policy experts are working in 28 countries to turn our solutions into action."
+ELECTRIC VEHICLE,RELATED_TO,FINANCIAL SENTIMENT,doc_60,Financial Markets : Bullish Sentiment Continues to Overcome.
+ELECTRIC VEHICLE,COMPARED_TO,MARKET,doc_60,Electric vehicle financial sentiment comparison between US and global market
+ELECTRIC VEHICLE,COMPARED_TO,GLOBAL MARKET,doc_60,Electric vehicle financial sentiment comparison between US and global market
+GLOBAL ECONOMY,AFFECTS,INVESTOR RISK APPETITE,doc_60,"Under the strong economy, the risk appetite of investors has"
+TESLA,FOUNDED_BY,GROUP_OF_ENGINEERS,doc_61,Founded in 2003 by a group of engineers in Silicon Valley
+TESLA,CEO,ELON_MUSK,doc_61,Since serial entrepreneur Elon Musk became CEO in 2008
+TESLA,TOP_SELLING_EV_BRAND,TRUE,doc_61,keeping its position as the top-selling EV brand globally
+TESLA,VEHICLE_MODEL,MODEL_S,doc_61,the Model S sedan
+TESLA,VEHICLE_MODEL,MODEL_3,doc_61,the mass-market Model 3
+TESLA,VEHICLE_MODEL,CYBERTRUCK,doc_61,the Cybertruck
+TESLA,VEHICLE_MODEL,MODEL_Y,doc_61,the Model Y crossover
+TESLA,VEHICLE_DELIVERY,1.8_MILLION,doc_61,"In 2023, Tesla delivered its highest total of vehicles yet"
+TESLA,MARKET_CAP,692.79_BILLION,doc_61,"From 2010 to Aug. 1, 2024, Tesla's market cap increased from $2.23B to $692.79B"
+TESLA,FIRST_PROFIT,2020,doc_61,Tesla first turned a profit in 2020
+US_ECONOMY,IS_PROTECTED_BY,EV_TRANSITION,doc_62,The EV transition can protect the U.S. economy from recessions.
+OIL_USE,IS_REDUCED_BY,EV_TRANSITION,doc_62,The EV transition can protect the U.S. economy from recessions by reducing our oil use.
+US_ECONOMY,IS_VULNERABLE_TO,OIL_PRICE_SHOCKS,doc_62,The U.S.’ vulnerability to oil price shocks is reduced by the EV transition.
+CONSUMER_SENTIMENT,IS_DEPRESSED_BY,HIGH_GAS_PRICES,doc_62,High gas prices depress consumer sentiment.
+CONSUMPTION,IS_WEAKENED_BY,HIGH_GAS_PRICES,doc_62,High gas prices weaken consumption.
+US_ECONOMY,IS_UNDERMINED_BY,RISING_GAS_PRICES,doc_62,Rising gasoline prices undermine the economy via their impact on consumer sentiment.
+CONSUMER_SPENDING,CONSTITUTES,70_PERCENT_OF_GDP,doc_62,Consumer spending constitutes roughly 70% of GDP.
+US_OIL_PRODUCTION,IS_EQUAL_TO,US_OIL_CONSUMPTION,doc_62,U.S. oil production equalling its consumption.
+US_ECONOMY,IS_A_NET_EXPORTER_OF,OIL_AND_OIL_PRODUCTS,doc_62,The U.S.’ new status as a net exporter of oil and oil products in dollar terms.
+VEHICLES_ON_THE_ROAD,WILL_BE,50_PERCENT_EV,doc_62,Current policies and reasonable forecasts of EV adoption suggest that 50% of the vehicles on the road in 2040 will be EVs.
+CHINA,DOMINATES,ELECTRIC_VEHICLE_MARKET,doc_63,became a world leader in making and buying EVs.
+CHINA,LEADS,ELECTRIC_VEHICLE_SALES,doc_63,the number of EVs sold annually in the country grew from 1.3 million to a whopping 6.8 million.
+CHINA,SUPPORTS,ELECTRIC_VEHICLE_INDUSTRY,doc_63,generous government subsidies to support for lithium batteries.
+CHINA,BOOSTS,CLIMATE_POLICY,doc_63,boosted China in its quest to become one of the world’s leaders in climate policy.
+CHINA,EMERGES,HOME_GROWN_EV_BRANDS,doc_63,a slew of homegrown EV brands have emerged.
+CHINA,CULTIVATES,YOUNG_CAR_BUYERS,doc_63,cultivated a large group of young car buyers.
+TESLA,CONTRIBUTES,ELECTRIC_VEHICLE_INNOVATION,doc_63,"Tesla, Chinese battery tech researchers, and consumers across the rest of Asia."
+CHINA,INVESTS,ELECTRIC_VEHICLE_RESEARCH,doc_63,invested in completely new territory: cars powered entirely by batteries.
+CHINA,TAKES_RISK,ELECTRIC_VEHICLE_INNOVATION,doc_63,"the risks were extremely high; at this point, EVs were only niche experiments made by brands like General Motors or Toyota."
+CHINA,GAINS_EDGE,AUTO_INDUSTRY,doc_63,an edge for China in what could be a significant slice of the auto industry.
+BYD,TOP_SELLING_ELECTRIC_CAR,2024,doc_64,BYD has surpassed Tesla in the last Quarter 2024 as top-selling electric car seller.
+Tesla,TOP_SELLING_ELECTRIC_CAR,2023,doc_64,BYD has surpassed Tesla in the last Quarter 2024 as top-selling electric car seller.
+Tesla,TOUGHEST_COMPETITOR,BYD,doc_64,"When January 2023, he was asked to name the toughest competitor, his reply was âsome company out of China,â"
+CHINA,IS_ELECTRIC_VEHICLE_HUB,TRUE,doc_65,China’s rise as an EV and EV component manufacturing hub.
+CHINA,HAS_LARGE_AUTOMOTIVE_MARKET,TRUE,doc_65,the largest automotive market in the world
+CHINA,EXPORTS_ELECTRIC_VEHICLES,TRUE,doc_65,"exports grow, they will shape the industry globally"
+CHINA,HAS_SUCCESSFUL_INDUSTRIAL_POLICY,TRUE,doc_65,one of the most successful cases of industrial policy in the country’s recent history
+CHINA,PROVIDES_SUBSIDIES,TRUE,doc_65,"Extensive government interventions, including subsidies"
+CHINA,SUPPORTS_LOCAL_GOVERNMENT_EXPERIMENTATION,TRUE,doc_65,local government experimentation and support for producers
+CHINA,HAS_INCREASINGLY_QUALITY_VEHICLES,TRUE,doc_65,Vehicles made in China are affordable and of increasing quality
+CHINA,IS_COST_COMPETITIVE,TRUE,doc_65,making them attractive to consumers worldwide
+CHINA,IS_TECHNOLOGICALLY_ADVANCED,TRUE,doc_65,technological advancements in battery technology
+CHINA,HAS_INTERNATIONALIZED_ELECTRIC_VEHICLE_COMPANIES,TRUE,doc_65,the internationalization of Chinese EV firms
+CHINA,PRODUCES_NEARLY_TWO_THIRDS_OF_WORLD_S_EV,WORLD_S_EV,doc_66,Its firms produce nearly two-thirds of the world’s EVs.
+CHINA,PRODUCES_MORE_THAN_THREE_QUARTERS_OF_WORLD_S_EV_BATTERIES,WORLD_S_EV_BATTERIES,doc_66,They also have produced more than three-quarters of EV batteries.
+CHINA,HAS_NOTABLE_INNOVATIONS_IN_EV_PRODUCTS,EV_PRODUCTS,doc_66,"They also have produced notable innovations in EV products, processes, and customer experiences."
+CHINA,ACCOUNTS_FOR_62_PERCENT_OF_GLOBAL_EV_PRODUCTION,GLOBAL_EV_PRODUCTION,doc_66,"In 2022, China accounted for 62 percent of global EV production"
+CHINA,ACCOUNTS_FOR_59_PERCENT_OF_GLOBAL_EV_SALES,GLOBAL_EV_SALES,doc_66,and 59 percent of global EV sales.
+CHINA,HAS_GLOBAL_LEAD_IN_EV_BATTERY_PRODUCTION,GLOBAL_EV_BATTERY_PRODUCTION,doc_66,China’s two largest EV battery producers—CATL and FDB—alone account for over one-half of global EV battery production
+CHINA,PRODUCES_75_PERCENT_OF_WORLD_S_LITHIUM_ION_BATTERIES,WORLD_S_LITHIUM_ION_BATTERIES,doc_66,"in total, Chinese manufacturers produce 75 percent of the world’s lithium-ion batteries."
+CHINA,HAS_BENEFITED_FROM_AGGRESSIVE_INDUSTRIAL_POLICY,AGGRESSIVE_INDUSTRIAL_POLICY,doc_66,China’s EV industry has benefited greatly from aggressive industrial policy
+CHINA,HAS_SPENT_OVER_230_BILLION_IN_SUBSIDIES,SUBSIDIES,doc_66,lavish expenditure of over $230 billion in subsidies to the sector from 2009 to 2023
+CHINA,HAS_LEADING_LEVELS_OF_PUBLIC_R_D_INVESTMENT,PUBLIC_R_D_INVESTMENT,doc_66,world-leading levels of public research and development (R&D) investment in EVs
+EUROPEAN MARKETS,GROWTH_RATE,11%,doc_67,"EV sales increased by 11% from the same period last year,"
+EUROPEAN MARKETS,MARKET_SHARE,50%,doc_67,"total electric vehicle market share has crept above the 50% mark again,"
+CHINA,PHEV_GROWTH_RATE,98%,doc_67,"PHEV sales in China, up by 98% in Q2 2024 vs. Q2 2023,"
+EUROPEAN MARKETS,HYBRID_GROWTH_RATE,21%,doc_67,"sales of full and mild hybrids, which grew by 21% in Q2 2024 vs. Q2 2023,"
+FRANCE,HYBRID_GROWTH_RATE,40%,doc_67,hybrid sales growth was particularly apparent in France (40%)
+SPAIN,HYBRID_GROWTH_RATE,27%,doc_67,hybrid sales growth was particularly apparent in Spain (27%)
+EUROPEAN MARKETS,BEV_MARKET_SHARE,37%,doc_67,"the electrified vehicle market share reached a new height. More than one in three vehicles (37%) sold in these markets in the second quarter of 2024 were BEVs,"
+THE_MOTLEY_FOOL,FOUNDING_YEAR,1993,doc_68,Founded in 1993
+THE_MOTLEY_FOOL,MISSION,MAKE_WORLD_SMARTER_HAPPIER_RICHER,doc_68,"making the world smarter, happier, and richer"
+AUTOMOTIVE_STOCKS,SECTOR,CONSUMER_DURABLES,doc_68,Automotive stocks are part of the consumer durables sector
+AUTOMOTIVE_COMPANIES,CYCLICAL,TRUE,doc_68,Automakers and their suppliers are cyclical stocks
+EVS,INVESTMENT_PRIORITY,TRUE,doc_68,forgo investment in traditional internal-combustion engines in favor of EVs
+AUTOMOTIVE_COMPANIES,DIVIDEND_PAYERS,TRUE,doc_68,Many automotive companies also pay dividends to their shareholders
+AUTOMOTIVE_TECHNOLOGIES,INVESTMENT_PRIORITY,TRUE,doc_68,Virtually all automakers and many parts suppliers are also making big investments in future technologies
+AUTOMOTIVE_COMPANIES,CASH_RESERVE_HOLDERS,TRUE,doc_68,Now most global automakers tend to keep substantial cash reserves
+AUTOMOTIVE_COMPANIES,NEW_PRODUCT_INVESTORS,TRUE,doc_68,Automakers must constantly invest to be sure they have a steady flow of new products in the pipeline
+EVS,COMPETITIVE_ADVANTAGE,TRUE,doc_68,Most experts believe those technologies will be necessary for automakers if they are to stay competitive
+Deloitte Insights,PUBLISHES,electric vehicle trends,doc_69,"Deloitte Insights Jul 28, 2020"
+Tesla,SCORES,77% of US electric auto sales,doc_69,Tesla scores 77% of US electric auto sales in November
+Deloitte,DELIVERS,proprietary research,doc_69,Deloitte Insights and our research centers deliver proprietary research
+CHINA,HAS_INTERNATIONALIZED_ELECTRIC_VEHICLE_INDUSTRY,TRUE,doc_7,"China’s electric vehicle industry, its internationalization"
+CHINA,IS_LARGEST_AUTOMOTIVE_MARKET,TRUE,doc_7,the largest automotive market in the world
+CHINA,OFFERS_AFFORDABLE_ELECTRIC_VEHICLES,TRUE,doc_7,Vehicles made in China are affordable
+CHINA,HAS_EXTENSIVE_GOVERNMENT_INTERVENTIONS,TRUE,doc_7,"Extensive government interventions, including subsidies"
+CHINA,HAS_SUBSIDIZED_ELECTRIC_VEHICLE_MANUFACTURERS,TRUE,doc_7,deployment of subsidies that helped lower the cost of vehicles
+CHINA,HAS_LOCAL_GOVERNMENT_SUPPORT,TRUE,doc_7,local government experimentation and support for producers
+CHINA,HAS_TECHNOLOGICAL_ADVANCEMENTS,TRUE,doc_7,technological advancements in battery technology
+ELECTRIC_VEHICLE,SALES,10M,doc_70,annual sales of electrified passenger vehicles exceeded ten million units in 2022
+ELECTRIC_VEHICLE,SALES_GROWTH,50%,doc_70,an increase of more than 50 percent over sales in 2021
+ELECTRIC_VEHICLE,PROJECTED_SALES,40M,doc_70,McKinsey projects that they will reach roughly 40 million in 2030
+PUBLIC_CHARGER,AVAILABILITY,2.6M,doc_70,about 2.6 million ports were available in 2022
+PUBLIC_CHARGER,NEEDED_AVAILABILITY,9.5M,doc_70,the country will need approximately 9.5 million ports by 2025
+PUBLIC_CHARGER,NEEDED_AVAILABILITY,28M,doc_70,the country will need approximately 28.0 million ports by 2030
+ELECTRIC_VEHICLE,CHARGING_CONVENIENCE,CURRENT,doc_70,consumers may hesitate to make the shift from an internal combustion engine (ICE) vehicle
+ELECTRIC_VEHICLE,IDEAL_CHARGING_NETWORK,CONVENIENT,doc_70,prospective EV buyers want the same convenience they now enjoy with ICE vehicles
+ELECTRIC_VEHICLE,BATTERY_CAPACITY,310MILES,doc_70,prospective EV buyers say they want to get more than 310 miles per full charge
+ELECTRIC_VEHICLE,BATTERY_CAPACITY,400MILES,doc_70,40 percent state they would prefer to see a driving range of 400 miles or more
+Electric Vehicle,HAS_NO_TAILPIPE_EMISSIONS,true,doc_8,Electric vehicles (EVs) have no tailpipe emissions.
+Electric Vehicle,GENERATES_EMISSIONS,varies,doc_8,"Generating the electricity used to charge EVs, however, may create carbon pollution."
+Electric Vehicle,IS_MORE_ENERGY_EFFICIENT_THAN,Gasoline Vehicle,doc_8,EVs use approximately 87%–91% of the energy from the battery and regenerative braking to propel the vehicle.
+Electric Vehicle,HAS_LOWER_GREENHOUSE_GAS_EMISSIONS_THAN,Gasoline Vehicle,doc_8,"Even accounting for these electricity emissions, research shows that an EV is typically responsible for lower levels of greenhouse gases (GHGs) than an average new gasoline car."
+Electric Vehicle,USES_RENEWABLE_ENERGY,increasing,doc_8,"To the extent that more renewable energy sources like wind and solar are used to generate electricity, the total GHGs associated with EVs could be even lower."
+Electric Vehicle,HAS_LOWER_MANUFACTURING_EMISSIONS_THAN,Gasoline Vehicle,doc_8,Some studies have shown that making a typical EV can create more carbon pollution than making a gasoline car.
+Electric Vehicle,HAS_LOWER_TOTAL_LIFETIME_EMISSIONS_THAN,Gasoline Vehicle,doc_8,"Over the lifetime of the vehicle, total GHG emissions associated with manufacturing, charging, and driving an EV are typically lower than the total GHGs associated with a gasoline car."
+Electric Vehicle,IS_RESPONSIBLE_FOR_ZERO_TAILPIPE_EMISSIONS,true,doc_8,Electric vehicles (EVs) have no tailpipe emissions.
+Electric Vehicle,GENERATES_LOWER_GREENHOUSE_GAS_EMISSIONS_THAN,Gasoline Vehicle,doc_8,"Even accounting for these electricity emissions, research shows that an EV is typically responsible for lower levels of greenhouse gases (GHGs) than an average new gasoline car."
+UNITED_STATES,HAS_ELECTRIC_VEHICLE_MARKET,SIGNIFICANT_GROWTH,doc_9,The United States EV market is almost singlehandedly being carried...
+BATTERY_ELECTRIC_VEHICLES,HAD_SALES,OVER_TWO_MILLION,doc_9,The sales of battery electric and plug-in hybrid electric cars tipped over the two-million-vehicle mark for the first time in 2019.
+PLUG_IN_HYBRID_ELECTRIC_VEHICLES,HAD_SALES,OVER_TWO_MILLION,doc_9,The sales of battery electric and plug-in hybrid electric cars tipped over the two-million-vehicle mark for the first time in 2019.
+ELECTRIC_VEHICLES,WILL_HAVE_SIGNIFICANT_GROWTH,UP_TO_2030,doc_9,"The significant growth of EVs leading up to 2030 will present major opportunities and challenges for traditional original equipment manufacturers (OEMs), new-entrant OEMs, captive finance companies and dealerships."
+TRADITIONAL_OEMs,WILL_FIND_INSIGHTS,IN_THIS_REPORT,doc_9,"In particular, traditional OEMs will find insights in this report that can help them re-prioritise their customers and strategies in a volatile competitive landscape."
+ELECTRIC_VEHICLES,WILL_PRESENT_MAJOR_OPPORTUNITIES,FOR_OEMs,doc_9,"The significant growth of EVs leading up to 2030 will present major opportunities and challenges for traditional original equipment manufacturers (OEMs), new-entrant OEMs, captive finance companies and dealerships."
+ELECTRIC_VEHICLES,WILL_PRESENT_MAJOR_CHALLENGES,FOR_OEMs,doc_9,"The significant growth of EVs leading up to 2030 will present major opportunities and challenges for traditional original equipment manufacturers (OEMs), new-entrant OEMs, captive finance companies and dealerships."
+BATTERY_ELECTRIC_VEHICLES,ARE_REFERRED_TO_AS,ELECTRIC_VEHICLES,doc_9,"In this report, we use the term electric vehicles (EVs) to refer to battery electric vehicles (BEVs), as well as plug-in hybrid electric vehicles (PHEVs)."
+PLUG_IN_HYBRID_ELECTRIC_VEHICLES,ARE_REFERRED_TO_AS,ELECTRIC_VEHICLES,doc_9,"In this report, we use the term electric vehicles (EVs) to refer to battery electric vehicles (BEVs), as well as plug-in hybrid electric vehicles (PHEVs)."
+ELECTRIC_VEHICLES,WILL_TAKE_CENTRE_STAGE,IN_THE_FUTURE,doc_9,"By letting today’s insights fuel the journey for the next ten years, we can accelerate beyond the obstacles the pandemic has brought and toward a future where EVs take centre stage."
